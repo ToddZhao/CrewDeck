@@ -6,8 +6,8 @@ import os
 final class CompanionBluetoothCentral: NSObject, ObservableObject {
     private static let serviceUUID = CBUUID(string: "6D951BA3-8F41-4C45-9D8A-12085E0D7A10")
     private static let notifyCharacteristicUUID = CBUUID(string: "25C1B67B-E903-4A0C-8A78-3EE8AB7317B7")
-    private static let restoreIdentifier = "top.fengye.CodeIslandCompanion.bluetooth-central"
-    private static let log = Logger(subsystem: "top.fengye.CodeIslandCompanion", category: "bluetooth-central")
+    private static let restoreIdentifier = "top.fengye.CrewDeckCompanion.bluetooth-central"
+    private static let log = Logger(subsystem: "top.fengye.CrewDeckCompanion", category: "bluetooth-central")
 
     @Published private(set) var scanning = false
     @Published private(set) var connectedPeripheralName: String?
@@ -81,7 +81,7 @@ final class CompanionBluetoothCentral: NSObject, ObservableObject {
 
         peripheral = discoveredPeripheral
         discoveredPeripheral.delegate = self
-        connectedPeripheralName = advertisedName ?? discoveredPeripheral.name ?? "CodeIsland Mac"
+        connectedPeripheralName = advertisedName ?? discoveredPeripheral.name ?? "CrewDeck Mac"
         centralManager.connect(
             discoveredPeripheral,
             options: [
@@ -157,7 +157,7 @@ extension CompanionBluetoothCentral: CBCentralManagerDelegate {
             if let restoredPeripheral = restored.first {
                 self.peripheral = restoredPeripheral
                 restoredPeripheral.delegate = self
-                self.connectedPeripheralName = restoredPeripheral.name ?? "CodeIsland Mac"
+                self.connectedPeripheralName = restoredPeripheral.name ?? "CrewDeck Mac"
                 restoredPeripheral.discoverServices([Self.serviceUUID])
             }
 
@@ -186,7 +186,7 @@ extension CompanionBluetoothCentral: CBCentralManagerDelegate {
                 central.stopScan()
             }
             self.scanning = false
-            self.connectedPeripheralName = peripheral.name ?? self.connectedPeripheralName ?? "CodeIsland Mac"
+            self.connectedPeripheralName = peripheral.name ?? self.connectedPeripheralName ?? "CrewDeck Mac"
             peripheral.discoverServices([Self.serviceUUID])
         }
     }
@@ -222,7 +222,7 @@ extension CompanionBluetoothCentral: CBPeripheralDelegate {
             }
 
             guard let service = peripheral.services?.first(where: { $0.uuid == Self.serviceUUID }) else {
-                self.lastError = L10n.t(zh: "没有找到 CodeIsland 蓝牙服务", en: "Couldn't find the CodeIsland Bluetooth service")
+                self.lastError = L10n.t(zh: "没有找到 CrewDeck 蓝牙服务", en: "Couldn't find the CrewDeck Bluetooth service")
                 return
             }
 
@@ -242,7 +242,7 @@ extension CompanionBluetoothCentral: CBPeripheralDelegate {
             }
 
             guard let characteristic = service.characteristics?.first(where: { $0.uuid == Self.notifyCharacteristicUUID }) else {
-                self.lastError = L10n.t(zh: "没有找到 CodeIsland 蓝牙通知通道", en: "Couldn't find the CodeIsland Bluetooth notification channel")
+                self.lastError = L10n.t(zh: "没有找到 CrewDeck 蓝牙通知通道", en: "Couldn't find the CrewDeck Bluetooth notification channel")
                 return
             }
 

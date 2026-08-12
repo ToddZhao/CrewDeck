@@ -7,7 +7,7 @@ Use this file as the source text when preparing the first public App Store submi
 - Version: `1.0.0`
 - Build: `4`
 - Platforms: iPhone, Apple Watch
-- Bundle ID: `top.fengye.CodeIslandCompanion`
+- Bundle ID: `com.crewdeck.companion`
 - Category: Developer Tools
 - Secondary category: Productivity
 
@@ -18,7 +18,7 @@ Use this file as the source text when preparing the first public App Store submi
 Name:
 
 ```text
-Code Island Buddy
+CrewDeck Buddy
 ```
 
 Subtitle:
@@ -36,7 +36,7 @@ Promotional text:
 Description:
 
 ```text
-Code Island Buddy 是 Code Island Mac 应用的 iPhone 与 Apple Watch 端。
+CrewDeck Buddy 是 CrewDeck Mac 应用的 iPhone 与 Apple Watch 端。
 
 它会把 Mac 上当前 AI agent 的状态同步到 iPhone、灵动岛、锁屏、StandBy 和 Apple Watch。你可以快速查看当前会话、工作区、工具调用、最近动态，以及需要你回答的问题。
 
@@ -69,7 +69,7 @@ What's New:
 Name:
 
 ```text
-Code Island Buddy
+CrewDeck Buddy
 ```
 
 Subtitle:
@@ -87,7 +87,7 @@ Follow your Code Island sessions from Dynamic Island, Lock Screen, StandBy, and 
 Description:
 
 ```text
-Code Island Buddy brings Code Island Mac sessions to iPhone and Apple Watch.
+CrewDeck Buddy brings CrewDeck Mac sessions to iPhone and Apple Watch.
 
 It mirrors the current AI agent state from your Mac to iPhone, Dynamic Island, Lock Screen, StandBy, and Apple Watch. You can glance at the active session, workspace, tool activity, recent messages, and questions that need your attention.
 
@@ -120,13 +120,13 @@ Initial public release. Adds iPhone, Dynamic Island, Lock Screen, StandBy, Apple
 Support URL:
 
 ```text
-https://github.com/wxtsky/CodeIsland
+https://github.com/ToddZhao/CrewDeck
 ```
 
 Marketing URL:
 
 ```text
-https://github.com/wxtsky/CodeIsland
+https://github.com/ToddZhao/CrewDeck
 ```
 
 Privacy Policy URL:

@@ -1,4 +1,4 @@
-name: CodeIslandCompanion
+name: CrewDeckCompanion
 options:
   bundleIdPrefix: top.fengye
   deploymentTarget:
@@ -12,184 +12,184 @@ settings:
     CURRENT_PROJECT_VERSION: "4"
     MARKETING_VERSION: "1.0.0"
 targets:
-  CodeIslandCompanion:
+  CrewDeckCompanion:
     type: application
     platform: iOS
     deploymentTarget: "17.0"
     sources:
-      - path: CodeIslandCompanion
+      - path: CrewDeckCompanion
       - path: Shared
-      - path: ../../Sources/CodeIsland/AntiGravityView.swift
-      - path: ../../Sources/CodeIsland/BuddyView.swift
-      - path: ../../Sources/CodeIsland/ClineView.swift
-      - path: ../../Sources/CodeIsland/CopilotView.swift
-      - path: ../../Sources/CodeIsland/CursorView.swift
-      - path: ../../Sources/CodeIsland/DexView.swift
-      - path: ../../Sources/CodeIsland/DroidView.swift
-      - path: ../../Sources/CodeIsland/GeminiView.swift
-      - path: ../../Sources/CodeIsland/HermesView.swift
-      - path: ../../Sources/CodeIsland/KimiView.swift
-      - path: ../../Sources/CodeIsland/MascotMotion.swift
-      - path: ../../Sources/CodeIsland/MascotTimeline.swift
-      - path: ../../Sources/CodeIsland/OpenCodeView.swift
-      - path: ../../Sources/CodeIsland/PixelCharacterView.swift
-      - path: ../../Sources/CodeIsland/QoderView.swift
-      - path: ../../Sources/CodeIsland/QwenView.swift
-      - path: ../../Sources/CodeIsland/StepFunView.swift
-      - path: ../../Sources/CodeIsland/TraeView.swift
-      - path: ../../Sources/CodeIsland/WorkBuddyView.swift
+      - path: ../../Sources/CrewDeck/AntiGravityView.swift
+      - path: ../../Sources/CrewDeck/BuddyView.swift
+      - path: ../../Sources/CrewDeck/ClineView.swift
+      - path: ../../Sources/CrewDeck/CopilotView.swift
+      - path: ../../Sources/CrewDeck/CursorView.swift
+      - path: ../../Sources/CrewDeck/DexView.swift
+      - path: ../../Sources/CrewDeck/DroidView.swift
+      - path: ../../Sources/CrewDeck/GeminiView.swift
+      - path: ../../Sources/CrewDeck/HermesView.swift
+      - path: ../../Sources/CrewDeck/KimiView.swift
+      - path: ../../Sources/CrewDeck/MascotMotion.swift
+      - path: ../../Sources/CrewDeck/MascotTimeline.swift
+      - path: ../../Sources/CrewDeck/OpenCodeView.swift
+      - path: ../../Sources/CrewDeck/PixelCharacterView.swift
+      - path: ../../Sources/CrewDeck/QoderView.swift
+      - path: ../../Sources/CrewDeck/QwenView.swift
+      - path: ../../Sources/CrewDeck/StepFunView.swift
+      - path: ../../Sources/CrewDeck/TraeView.swift
+      - path: ../../Sources/CrewDeck/WorkBuddyView.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CodeIslandCompanion
-        INFOPLIST_FILE: CodeIslandCompanion/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CrewDeckCompanion
+        INFOPLIST_FILE: CrewDeckCompanion/Info.plist
         TARGETED_DEVICE_FAMILY: "1,2"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
     dependencies:
-      - target: CodeIslandCompanionWidget
+      - target: CrewDeckCompanionWidget
         embed: true
-      - target: CodeIslandWatchApp
+      - target: CrewDeckWatchApp
         embed: true
       - sdk: AppIntents.framework
       - sdk: WatchConnectivity.framework
-  CodeIslandCompanionWidget:
+  CrewDeckCompanionWidget:
     type: app-extension
     platform: iOS
     deploymentTarget: "17.0"
     sources:
-      - path: CodeIslandCompanionWidget
+      - path: CrewDeckCompanionWidget
       - path: Shared
-      - path: ../../Sources/CodeIsland/AntiGravityView.swift
-      - path: ../../Sources/CodeIsland/BuddyView.swift
-      - path: ../../Sources/CodeIsland/ClineView.swift
-      - path: ../../Sources/CodeIsland/CopilotView.swift
-      - path: ../../Sources/CodeIsland/CursorView.swift
-      - path: ../../Sources/CodeIsland/DexView.swift
-      - path: ../../Sources/CodeIsland/DroidView.swift
-      - path: ../../Sources/CodeIsland/GeminiView.swift
-      - path: ../../Sources/CodeIsland/HermesView.swift
-      - path: ../../Sources/CodeIsland/KimiView.swift
-      - path: ../../Sources/CodeIsland/MascotMotion.swift
-      - path: ../../Sources/CodeIsland/MascotTimeline.swift
-      - path: ../../Sources/CodeIsland/OpenCodeView.swift
-      - path: ../../Sources/CodeIsland/PixelCharacterView.swift
-      - path: ../../Sources/CodeIsland/QoderView.swift
-      - path: ../../Sources/CodeIsland/QwenView.swift
-      - path: ../../Sources/CodeIsland/StepFunView.swift
-      - path: ../../Sources/CodeIsland/TraeView.swift
-      - path: ../../Sources/CodeIsland/WorkBuddyView.swift
+      - path: ../../Sources/CrewDeck/AntiGravityView.swift
+      - path: ../../Sources/CrewDeck/BuddyView.swift
+      - path: ../../Sources/CrewDeck/ClineView.swift
+      - path: ../../Sources/CrewDeck/CopilotView.swift
+      - path: ../../Sources/CrewDeck/CursorView.swift
+      - path: ../../Sources/CrewDeck/DexView.swift
+      - path: ../../Sources/CrewDeck/DroidView.swift
+      - path: ../../Sources/CrewDeck/GeminiView.swift
+      - path: ../../Sources/CrewDeck/HermesView.swift
+      - path: ../../Sources/CrewDeck/KimiView.swift
+      - path: ../../Sources/CrewDeck/MascotMotion.swift
+      - path: ../../Sources/CrewDeck/MascotTimeline.swift
+      - path: ../../Sources/CrewDeck/OpenCodeView.swift
+      - path: ../../Sources/CrewDeck/PixelCharacterView.swift
+      - path: ../../Sources/CrewDeck/QoderView.swift
+      - path: ../../Sources/CrewDeck/QwenView.swift
+      - path: ../../Sources/CrewDeck/StepFunView.swift
+      - path: ../../Sources/CrewDeck/TraeView.swift
+      - path: ../../Sources/CrewDeck/WorkBuddyView.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CodeIslandCompanion.Widget
-        INFOPLIST_FILE: CodeIslandCompanionWidget/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CrewDeckCompanion.Widget
+        INFOPLIST_FILE: CrewDeckCompanionWidget/Info.plist
         TARGETED_DEVICE_FAMILY: "1,2"
         ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
         SKIP_INSTALL: YES
-  CodeIslandWatchApp:
+  CrewDeckWatchApp:
     type: application
     platform: watchOS
     deploymentTarget: "10.0"
     sources:
-      - path: CodeIslandWatchApp
-      - path: CodeIslandCompanion/CompanionModels.swift
+      - path: CrewDeckWatchApp
+      - path: CrewDeckCompanion/CompanionModels.swift
       - path: Shared/CompanionDisplayText.swift
       - path: Shared/SharedMascotView.swift
       - path: Shared/WatchStateStore.swift
       - path: Shared/L10n.swift
-      - path: ../../Sources/CodeIsland/AntiGravityView.swift
-      - path: ../../Sources/CodeIsland/BuddyView.swift
-      - path: ../../Sources/CodeIsland/ClineView.swift
-      - path: ../../Sources/CodeIsland/CopilotView.swift
-      - path: ../../Sources/CodeIsland/CursorView.swift
-      - path: ../../Sources/CodeIsland/DexView.swift
-      - path: ../../Sources/CodeIsland/DroidView.swift
-      - path: ../../Sources/CodeIsland/GeminiView.swift
-      - path: ../../Sources/CodeIsland/HermesView.swift
-      - path: ../../Sources/CodeIsland/KimiView.swift
-      - path: ../../Sources/CodeIsland/MascotMotion.swift
-      - path: ../../Sources/CodeIsland/MascotTimeline.swift
-      - path: ../../Sources/CodeIsland/OpenCodeView.swift
-      - path: ../../Sources/CodeIsland/PixelCharacterView.swift
-      - path: ../../Sources/CodeIsland/QoderView.swift
-      - path: ../../Sources/CodeIsland/QwenView.swift
-      - path: ../../Sources/CodeIsland/StepFunView.swift
-      - path: ../../Sources/CodeIsland/TraeView.swift
-      - path: ../../Sources/CodeIsland/WorkBuddyView.swift
+      - path: ../../Sources/CrewDeck/AntiGravityView.swift
+      - path: ../../Sources/CrewDeck/BuddyView.swift
+      - path: ../../Sources/CrewDeck/ClineView.swift
+      - path: ../../Sources/CrewDeck/CopilotView.swift
+      - path: ../../Sources/CrewDeck/CursorView.swift
+      - path: ../../Sources/CrewDeck/DexView.swift
+      - path: ../../Sources/CrewDeck/DroidView.swift
+      - path: ../../Sources/CrewDeck/GeminiView.swift
+      - path: ../../Sources/CrewDeck/HermesView.swift
+      - path: ../../Sources/CrewDeck/KimiView.swift
+      - path: ../../Sources/CrewDeck/MascotMotion.swift
+      - path: ../../Sources/CrewDeck/MascotTimeline.swift
+      - path: ../../Sources/CrewDeck/OpenCodeView.swift
+      - path: ../../Sources/CrewDeck/PixelCharacterView.swift
+      - path: ../../Sources/CrewDeck/QoderView.swift
+      - path: ../../Sources/CrewDeck/QwenView.swift
+      - path: ../../Sources/CrewDeck/StepFunView.swift
+      - path: ../../Sources/CrewDeck/TraeView.swift
+      - path: ../../Sources/CrewDeck/WorkBuddyView.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CodeIslandCompanion.watchkitapp
-        INFOPLIST_FILE: CodeIslandWatchApp/Info.plist
-        CODE_SIGN_ENTITLEMENTS: CodeIslandWatchApp/CodeIslandWatchApp.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CrewDeckCompanion.watchkitapp
+        INFOPLIST_FILE: CrewDeckWatchApp/Info.plist
+        CODE_SIGN_ENTITLEMENTS: CrewDeckWatchApp/CrewDeckWatchApp.entitlements
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
     dependencies:
-      - target: CodeIslandWatchWidget
+      - target: CrewDeckWatchWidget
         embed: true
       - sdk: WatchConnectivity.framework
-  CodeIslandWatchWidget:
+  CrewDeckWatchWidget:
     type: app-extension
     platform: watchOS
     deploymentTarget: "10.0"
     sources:
-      - path: CodeIslandWatchWidget
-      - path: CodeIslandCompanion/CompanionModels.swift
+      - path: CrewDeckWatchWidget
+      - path: CrewDeckCompanion/CompanionModels.swift
       - path: Shared/CompanionDisplayText.swift
       - path: Shared/SharedMascotView.swift
       - path: Shared/WatchStateStore.swift
       - path: Shared/L10n.swift
-      - path: ../../Sources/CodeIsland/AntiGravityView.swift
-      - path: ../../Sources/CodeIsland/BuddyView.swift
-      - path: ../../Sources/CodeIsland/ClineView.swift
-      - path: ../../Sources/CodeIsland/CopilotView.swift
-      - path: ../../Sources/CodeIsland/CursorView.swift
-      - path: ../../Sources/CodeIsland/DexView.swift
-      - path: ../../Sources/CodeIsland/DroidView.swift
-      - path: ../../Sources/CodeIsland/GeminiView.swift
-      - path: ../../Sources/CodeIsland/HermesView.swift
-      - path: ../../Sources/CodeIsland/KimiView.swift
-      - path: ../../Sources/CodeIsland/MascotMotion.swift
-      - path: ../../Sources/CodeIsland/MascotTimeline.swift
-      - path: ../../Sources/CodeIsland/OpenCodeView.swift
-      - path: ../../Sources/CodeIsland/PixelCharacterView.swift
-      - path: ../../Sources/CodeIsland/QoderView.swift
-      - path: ../../Sources/CodeIsland/QwenView.swift
-      - path: ../../Sources/CodeIsland/StepFunView.swift
-      - path: ../../Sources/CodeIsland/TraeView.swift
-      - path: ../../Sources/CodeIsland/WorkBuddyView.swift
+      - path: ../../Sources/CrewDeck/AntiGravityView.swift
+      - path: ../../Sources/CrewDeck/BuddyView.swift
+      - path: ../../Sources/CrewDeck/ClineView.swift
+      - path: ../../Sources/CrewDeck/CopilotView.swift
+      - path: ../../Sources/CrewDeck/CursorView.swift
+      - path: ../../Sources/CrewDeck/DexView.swift
+      - path: ../../Sources/CrewDeck/DroidView.swift
+      - path: ../../Sources/CrewDeck/GeminiView.swift
+      - path: ../../Sources/CrewDeck/HermesView.swift
+      - path: ../../Sources/CrewDeck/KimiView.swift
+      - path: ../../Sources/CrewDeck/MascotMotion.swift
+      - path: ../../Sources/CrewDeck/MascotTimeline.swift
+      - path: ../../Sources/CrewDeck/OpenCodeView.swift
+      - path: ../../Sources/CrewDeck/PixelCharacterView.swift
+      - path: ../../Sources/CrewDeck/QoderView.swift
+      - path: ../../Sources/CrewDeck/QwenView.swift
+      - path: ../../Sources/CrewDeck/StepFunView.swift
+      - path: ../../Sources/CrewDeck/TraeView.swift
+      - path: ../../Sources/CrewDeck/WorkBuddyView.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CodeIslandCompanion.watchkitapp.Widget
-        INFOPLIST_FILE: CodeIslandWatchWidget/Info.plist
-        CODE_SIGN_ENTITLEMENTS: CodeIslandWatchWidget/CodeIslandWatchWidget.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CrewDeckCompanion.watchkitapp.Widget
+        INFOPLIST_FILE: CrewDeckWatchWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: CrewDeckWatchWidget/CrewDeckWatchWidget.entitlements
         ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
         SKIP_INSTALL: YES
-  CodeIslandCompanionUITests:
+  CrewDeckCompanionUITests:
     type: bundle.ui-testing
     platform: iOS
     deploymentTarget: "17.0"
     sources:
-      - path: CodeIslandCompanionUITests
-      - path: CodeIslandCompanion/StandByLayout.swift
+      - path: CrewDeckCompanionUITests
+      - path: CrewDeckCompanion/StandByLayout.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CodeIslandCompanionUITests
+        PRODUCT_BUNDLE_IDENTIFIER: top.fengye.CrewDeckCompanionUITests
         GENERATE_INFOPLIST_FILE: YES
-        TEST_TARGET_NAME: CodeIslandCompanion
+        TEST_TARGET_NAME: CrewDeckCompanion
         TARGETED_DEVICE_FAMILY: "1,2"
     dependencies:
-      - target: CodeIslandCompanion
+      - target: CrewDeckCompanion
 schemes:
-  CodeIslandCompanion:
+  CrewDeckCompanion:
     build:
       targets:
-        CodeIslandCompanion: all
-        CodeIslandCompanionWidget: all
-        CodeIslandWatchApp: all
-        CodeIslandWatchWidget: all
-        CodeIslandCompanionUITests: [test]
+        CrewDeckCompanion: all
+        CrewDeckCompanionWidget: all
+        CrewDeckWatchApp: all
+        CrewDeckWatchWidget: all
+        CrewDeckCompanionUITests: [test]
     run:
       config: Debug
     test:
       config: Debug
       targets:
-        - CodeIslandCompanionUITests
+        - CrewDeckCompanionUITests

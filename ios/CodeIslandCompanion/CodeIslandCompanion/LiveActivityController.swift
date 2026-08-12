@@ -3,15 +3,15 @@ import Foundation
 
 @MainActor
 final class LiveActivityController: ObservableObject {
-    private static let layoutVersionKey = "CodeIslandLiveActivityLayoutVersion"
+    private static let layoutVersionKey = "CrewDeckLiveActivityLayoutVersion"
     private static let currentLayoutVersion = "2026-05-29-compact-multi-session-v3"
 
     @Published private(set) var activityID: String?
     @Published private(set) var lastError: String?
     @Published private(set) var existingActivityCount = 0
 
-    private var activity: Activity<CodeIslandActivityAttributes>?
-    private var lastContentState: CodeIslandActivityAttributes.ContentState?
+    private var activity: Activity<CrewDeckActivityAttributes>?
+    private var lastContentState: CrewDeckActivityAttributes.ContentState?
     private var activityStateTask: Task<Void, Never>?
 
     var isRunning: Bool {
@@ -59,7 +59,7 @@ final class LiveActivityController: ObservableObject {
 
     func stopAll() {
         Task {
-            for activity in Activity<CodeIslandActivityAttributes>.activities {
+            for activity in Activity<CrewDeckActivityAttributes>.activities {
                 await activity.end(nil, dismissalPolicy: .immediate)
             }
             clearActivity(id: activityID)
@@ -69,7 +69,7 @@ final class LiveActivityController: ObservableObject {
     }
 
     private func recoverExistingActivity() {
-        existingActivityCount = Activity<CodeIslandActivityAttributes>.activities.count
+        existingActivityCount = Activity<CrewDeckActivityAttributes>.activities.count
         guard activity == nil, let existing = newestExistingActivity() else { return }
         activity = existing
         activityID = existing.id
@@ -78,7 +78,7 @@ final class LiveActivityController: ObservableObject {
     }
 
     private func recoverExistingActivity(endingDuplicates: Bool) async {
-        existingActivityCount = Activity<CodeIslandActivityAttributes>.activities.count
+        existingActivityCount = Activity<CrewDeckActivityAttributes>.activities.count
         guard let existing = newestExistingActivity() else {
             if activity != nil {
                 clearActivity(id: activityID)
@@ -94,14 +94,14 @@ final class LiveActivityController: ObservableObject {
         }
 
         guard endingDuplicates else { return }
-        for duplicate in Activity<CodeIslandActivityAttributes>.activities where duplicate.id != existing.id {
+        for duplicate in Activity<CrewDeckActivityAttributes>.activities where duplicate.id != existing.id {
             await duplicate.end(nil, dismissalPolicy: .immediate)
         }
-        existingActivityCount = Activity<CodeIslandActivityAttributes>.activities.count
+        existingActivityCount = Activity<CrewDeckActivityAttributes>.activities.count
     }
 
-    private func newestExistingActivity() -> Activity<CodeIslandActivityAttributes>? {
-        Activity<CodeIslandActivityAttributes>.activities.max {
+    private func newestExistingActivity() -> Activity<CrewDeckActivityAttributes>? {
+        Activity<CrewDeckActivityAttributes>.activities.max {
             $0.content.state.updatedAt < $1.content.state.updatedAt
         }
     }
@@ -111,7 +111,7 @@ final class LiveActivityController: ObservableObject {
         let storedVersion = UserDefaults.standard.string(forKey: Self.layoutVersionKey)
         guard storedVersion != Self.currentLayoutVersion else { return false }
 
-        let existingActivities = Activity<CodeIslandActivityAttributes>.activities
+        let existingActivities = Activity<CrewDeckActivityAttributes>.activities
         for activity in existingActivities {
             await activity.end(nil, dismissalPolicy: .immediate)
         }
@@ -119,14 +119,14 @@ final class LiveActivityController: ObservableObject {
         if !existingActivities.isEmpty {
             clearActivity(id: activityID)
         }
-        existingActivityCount = Activity<CodeIslandActivityAttributes>.activities.count
+        existingActivityCount = Activity<CrewDeckActivityAttributes>.activities.count
         UserDefaults.standard.set(Self.currentLayoutVersion, forKey: Self.layoutVersionKey)
         return !existingActivities.isEmpty
     }
 
     private func apply(_ payload: CompanionStatePayload, createIfNeeded: Bool) async {
         do {
-            let contentState = CodeIslandActivityAttributes.ContentState(payload: payload)
+            let contentState = CrewDeckActivityAttributes.ContentState(payload: payload)
             lastContentState = contentState
 
             if let activity {
@@ -136,7 +136,7 @@ final class LiveActivityController: ObservableObject {
             }
 
             guard createIfNeeded else { return }
-            let attributes = CodeIslandActivityAttributes(sessionId: payload.sessionId)
+            let attributes = CrewDeckActivityAttributes(sessionId: payload.sessionId)
             let content = ActivityContent(
                 state: contentState,
                 staleDate: Date().addingTimeInterval(90),
@@ -147,7 +147,7 @@ final class LiveActivityController: ObservableObject {
             activityID = existing.id
             observeState(of: existing)
             lastError = nil
-            existingActivityCount = Activity<CodeIslandActivityAttributes>.activities.count
+            existingActivityCount = Activity<CrewDeckActivityAttributes>.activities.count
         } catch {
             lastError = error.localizedDescription
             recoverExistingActivity()
@@ -155,8 +155,8 @@ final class LiveActivityController: ObservableObject {
     }
 
     private func update(
-        _ activity: Activity<CodeIslandActivityAttributes>,
-        with contentState: CodeIslandActivityAttributes.ContentState,
+        _ activity: Activity<CrewDeckActivityAttributes>,
+        with contentState: CrewDeckActivityAttributes.ContentState,
         status: CompanionStatus
     ) async {
         await activity.update(ActivityContent(
@@ -166,7 +166,7 @@ final class LiveActivityController: ObservableObject {
         ))
     }
 
-    private func observeState(of activity: Activity<CodeIslandActivityAttributes>) {
+    private func observeState(of activity: Activity<CrewDeckActivityAttributes>) {
         activityStateTask?.cancel()
         activityStateTask = Task { [weak self] in
             for await state in activity.activityStateUpdates {
@@ -182,7 +182,7 @@ final class LiveActivityController: ObservableObject {
         activity = nil
         activityID = nil
         lastContentState = nil
-        existingActivityCount = Activity<CodeIslandActivityAttributes>.activities.count
+        existingActivityCount = Activity<CrewDeckActivityAttributes>.activities.count
         activityStateTask?.cancel()
         activityStateTask = nil
     }

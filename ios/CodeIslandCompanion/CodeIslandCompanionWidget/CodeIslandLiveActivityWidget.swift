@@ -2,9 +2,9 @@ import ActivityKit
 import SwiftUI
 import WidgetKit
 
-struct CodeIslandLiveActivityWidget: Widget {
+struct CrewDeckLiveActivityWidget: Widget {
     var body: some WidgetConfiguration {
-        ActivityConfiguration(for: CodeIslandActivityAttributes.self) { context in
+        ActivityConfiguration(for: CrewDeckActivityAttributes.self) { context in
             LockScreenActivityView(state: context.state)
                 .activityBackgroundTint(Color(red: 0.04, green: 0.05, blue: 0.07))
                 .activitySystemActionForegroundColor(.white)
@@ -32,7 +32,7 @@ struct CodeIslandLiveActivityWidget: Widget {
 }
 
 private struct MinimalMascotBadge: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         ZStack {
@@ -56,9 +56,9 @@ private struct MinimalMascotBadge: View {
 }
 
 private struct LockScreenActivityView: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
-    private var sessions: [CodeIslandSessionActivityPreview] {
+    private var sessions: [CrewDeckSessionActivityPreview] {
         displaySessions(state)
     }
 
@@ -72,7 +72,7 @@ private struct LockScreenActivityView: View {
 }
 
 private struct SingleSessionLockScreenActivityView: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -106,10 +106,10 @@ private struct SingleSessionLockScreenActivityView: View {
 }
 
 private struct MultiSessionLockScreenActivityView: View {
-    let state: CodeIslandActivityAttributes.ContentState
-    let sessions: [CodeIslandSessionActivityPreview]
+    let state: CrewDeckActivityAttributes.ContentState
+    let sessions: [CrewDeckSessionActivityPreview]
 
-    private var visibleSessions: ArraySlice<CodeIslandSessionActivityPreview> {
+    private var visibleSessions: ArraySlice<CrewDeckSessionActivityPreview> {
         sessions.prefix(2)
     }
 
@@ -119,7 +119,7 @@ private struct MultiSessionLockScreenActivityView: View {
                 MultiSessionOverviewBadge(state: state)
 
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("CODE ISLAND")
+                    Text("CREWDECK")
                         .font(.system(size: 12, weight: .black, design: .rounded))
                         .foregroundStyle(.white)
                         .lineLimit(1)
@@ -155,7 +155,7 @@ private struct MultiSessionLockScreenActivityView: View {
 }
 
 private struct MultiSessionOverviewBadge: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         SharedMascotView(
@@ -189,7 +189,7 @@ private struct CompactSessionCountPill: View {
 }
 
 private struct MultiSessionLockScreenRow: View {
-    let session: CodeIslandSessionActivityPreview
+    let session: CrewDeckSessionActivityPreview
 
     var body: some View {
         HStack(spacing: 8) {
@@ -239,7 +239,7 @@ private struct MultiSessionLockScreenRow: View {
 }
 
 private struct ExpandedMessageView: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         if displaySessions(state).count > 1 {
@@ -253,7 +253,7 @@ private struct ExpandedMessageView: View {
                         .padding(.horizontal, 6)
                         .padding(.vertical, 3)
                         .background(statusColor(state.status).opacity(0.18), in: Capsule())
-                    Text(CompanionDisplayText.workspace(state.workspaceName) ?? "CodeIsland")
+                    Text(CompanionDisplayText.workspace(state.workspaceName) ?? "CrewDeck")
                         .font(.caption.weight(.bold))
                         .foregroundStyle(.white)
                         .lineLimit(1)
@@ -283,9 +283,9 @@ private struct ExpandedMessageView: View {
 }
 
 private struct ExpandedSessionOverview: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
-    private var sessions: [CodeIslandSessionActivityPreview] {
+    private var sessions: [CrewDeckSessionActivityPreview] {
         displaySessions(state)
     }
 
@@ -324,7 +324,7 @@ private struct ExpandedSessionOverview: View {
 }
 
 private struct CompactAgentView: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         HStack(spacing: 4) {
@@ -339,7 +339,7 @@ private struct CompactAgentView: View {
 }
 
 private struct ExpandedStatusDot: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         StatusDot(status: state.status, size: 8)
@@ -350,7 +350,7 @@ private struct ExpandedStatusDot: View {
 }
 
 private struct ExpandedTrailingStatus: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         if displaySessions(state).count > 1 {
@@ -362,7 +362,7 @@ private struct ExpandedTrailingStatus: View {
 }
 
 private struct CompactStatusView: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         HStack(spacing: 3) {
@@ -377,7 +377,7 @@ private struct CompactStatusView: View {
 }
 
 private struct AgentBadge: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         HStack(spacing: 8) {
@@ -391,7 +391,7 @@ private struct AgentBadge: View {
                 Text(CompanionDisplayText.subtitle(
                     workspaceName: state.workspaceName,
                     toolName: state.toolName,
-                    fallback: "CodeIsland"
+                    fallback: "CrewDeck"
                 ))
                     .font(.system(size: 11, weight: .medium, design: .monospaced))
                     .foregroundStyle(.white.opacity(0.62))
@@ -421,7 +421,7 @@ private struct SessionCountPill: View {
 }
 
 private struct StatusPill: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         HStack(spacing: 6) {
@@ -437,7 +437,7 @@ private struct StatusPill: View {
 }
 
 private struct SessionStackView: View {
-    let sessions: [CodeIslandSessionActivityPreview]
+    let sessions: [CrewDeckSessionActivityPreview]
     var compact: Bool
 
     var body: some View {
@@ -450,7 +450,7 @@ private struct SessionStackView: View {
 }
 
 private struct SessionPreviewRow: View {
-    let session: CodeIslandSessionActivityPreview
+    let session: CrewDeckSessionActivityPreview
     var compact: Bool
 
     var body: some View {
@@ -504,7 +504,7 @@ private struct StatusDot: View {
 }
 
 private struct MetadataRow: View {
-    let state: CodeIslandActivityAttributes.ContentState
+    let state: CrewDeckActivityAttributes.ContentState
 
     var body: some View {
         HStack(spacing: 8) {
@@ -539,7 +539,7 @@ private struct CompactChip: View {
     }
 }
 
-private func compactStatusText(_ state: CodeIslandActivityAttributes.ContentState) -> String {
+private func compactStatusText(_ state: CrewDeckActivityAttributes.ContentState) -> String {
     switch state.status {
     case "waitingApproval": return L10n.t(zh: "批", en: "OK")
     case "waitingQuestion": return L10n.t(zh: "问", en: "Q")
@@ -549,7 +549,7 @@ private func compactStatusText(_ state: CodeIslandActivityAttributes.ContentStat
     }
 }
 
-private func primaryText(_ state: CodeIslandActivityAttributes.ContentState) -> String {
+private func primaryText(_ state: CrewDeckActivityAttributes.ContentState) -> String {
     if state.status == "waitingQuestion", let questionText = CompanionDisplayText.message(state.questionText), !questionText.isEmpty {
         return questionText
     }
@@ -562,10 +562,10 @@ private func primaryText(_ state: CodeIslandActivityAttributes.ContentState) -> 
     return state.statusLabel
 }
 
-private func displaySessions(_ state: CodeIslandActivityAttributes.ContentState) -> [CodeIslandSessionActivityPreview] {
+private func displaySessions(_ state: CrewDeckActivityAttributes.ContentState) -> [CrewDeckSessionActivityPreview] {
     guard !state.sessions.isEmpty else {
         return [
-            CodeIslandSessionActivityPreview(
+            CrewDeckSessionActivityPreview(
                 sessionId: nil,
                 source: state.source,
                 status: state.status,
@@ -579,7 +579,7 @@ private func displaySessions(_ state: CodeIslandActivityAttributes.ContentState)
     return state.sessions
 }
 
-private func sessionText(_ session: CodeIslandSessionActivityPreview) -> String {
+private func sessionText(_ session: CrewDeckSessionActivityPreview) -> String {
     if let message = CompanionDisplayText.message(session.message), !message.isEmpty {
         return message
     }

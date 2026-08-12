@@ -1,9 +1,29 @@
 # Changelog
 
+## [v1.0.0] - 2026-08-12 (CrewDeck 商用首发)
+
+首个以 CrewDeck 品牌发行的商业版本，基于 CodeIsland（原作者 wxtsky，MIT）二次开发。
+
+### English
+- Rebrand from CodeIsland to CrewDeck across app, docs, and assets (logo, AppIcon).
+- Subscription support: in-app "Subscription & Activation" panel, activation-code flow with local Keychain storage + server-side verification (`SubscriptionManager`).
+- Business-event webhook forwarding with exponential backoff (`HookForwarder`), reusing the existing Webhook settings.
+- Sparkle auto-update wired to GitHub Release + signed `appcast.xml` (Developer ID signed & notarized DMG).
+- Privacy policy (`docs/PRIVACY.md`) and commercial guide (`docs/COMMERCIAL_GUIDE.md`) published.
+- MIT license retained for original author wxtsky; CrewDeck commercial redistribution copyright added.
+
+### 中文
+- 应用、文档与资源（logo、AppIcon）从 CodeIsland 全面重品牌为 CrewDeck。
+- 订阅能力：设置内新增「订阅与激活」面板，激活码流程采用 Keychain 本地存储 + 服务端校验（`SubscriptionManager`）。
+- 业务事件 webhook 转发，支持指数退避重试（`HookForwarder`），复用现有 Webhook 设置。
+- Sparkle 自动更新接入 GitHub Release 与已签名的 `appcast.xml`（Developer ID 签名并公证的 DMG）。
+- 发布隐私政策（`docs/PRIVACY.md`）与商用运营指南（`docs/COMMERCIAL_GUIDE.md`）。
+- 保留原作者 wxtsky 的 MIT 许可；补充 CrewDeck 商业分发版权。
+
 ## [v1.0.31] - 2026-07-23
 
 ### English
-- ZCode approval buttons — allow / always allow / deny now work from the island; verified against ZCode's agent-core schema, safely falls back to ZCode's own dialog when CodeIsland isn't running; restart ZCode once after updating (#258, thanks @JamesJian-tech)
+- ZCode approval buttons — allow / always allow / deny now work from the island; verified against ZCode's agent-core schema, safely falls back to ZCode's own dialog when CrewDeck isn't running; restart ZCode once after updating (#258, thanks @JamesJian-tech)
 - Support Codex Desktop hosted by ChatGPT.app — sessions discovered from rollout transcripts, live running/idle state from turn lifecycle events (#267, thanks @Haoo-7); Codex SessionEnd hook timeout capped at upstream's 3s limit (#279, thanks @hexsean)
 - Restore OpenCode plugin for current releases — maps the new session.next.* / permission.v2.* / question.v2.* events, plugin auto-repairs to the ESM build (#257, thanks @x22x22)
 - Detect Kimi Code CLI under ~/.kimi-code — new session layout, hooks, and chat text; legacy ~/.kimi still works (#274, thanks @zephyr110)
@@ -18,7 +38,7 @@
 - iOS companion: full English localization (#260) and automatic reconnect when returning to the foreground (#261) — both reach the phone with the next App Store update of Buddy
 
 ### 中文
-- ZCode 审批按钮上线——允许 / 始终允许 / 拒绝都能在岛上操作；契约对照 ZCode agent 内核 schema 逐条验证，CodeIsland 未运行时安全回落原生弹窗；升级后需重启一次 ZCode（#258，感谢 @JamesJian-tech）
+- ZCode 审批按钮上线——允许 / 始终允许 / 拒绝都能在岛上操作；契约对照 ZCode agent 内核 schema 逐条验证，CrewDeck 未运行时安全回落原生弹窗；升级后需重启一次 ZCode（#258，感谢 @JamesJian-tech）
 - 支持 ChatGPT.app 托管的 Codex Desktop——从 rollout transcript 发现会话，按 turn 生命周期事件实时显示运行/空闲状态（#267，感谢 @Haoo-7）；Codex SessionEnd hook 超时按上游 3 秒上限收紧（#279，感谢 @hexsean）
 - 恢复对新版 OpenCode 的插件支持——映射 session.next.* / permission.v2.* / question.v2.* 新事件，插件自动修复为 ESM 版本（#257，感谢 @x22x22）
 - 识别迁移到 ~/.kimi-code 的 Kimi Code CLI——新会话布局、hooks 与对话内容；旧版 ~/.kimi 继续兼容（#274，感谢 @zephyr110）
@@ -117,7 +137,7 @@
 ## [v1.0.28] - 2026-06-15
 
 ### English
-- Add Code Island Buddy companion app for iPhone & Apple Watch — Live Activity / Dynamic Island / Lock Screen / StandBy, with opt-in Mac broadcasting (off by default) (#218)
+- Add CrewDeck Buddy companion app for iPhone & Apple Watch — Live Activity / Dynamic Island / Lock Screen / StandBy, with opt-in Mac broadcasting (off by default) (#218)
 - Add support for Pi / Oh My Pi sessions with a dedicated mascot (#222)
 - Add support for Google Antigravity (Gemini-based) hooks as a new agent source (#215)
 - Detect Superset terminal sessions (window-level focus; Superset exposes no per-tab focus API) (#213)
@@ -132,7 +152,7 @@
 - Fix Warp tab activation across multiple windows and tabs (#205)
 
 ### 中文
-- 新增 Code Island Buddy iPhone / Apple Watch 伴侣 App——Live Activity / 灵动岛 / 锁屏 / 待机显示，Mac 端可选开启镜像广播（默认关闭）(#218)
+- 新增 CrewDeck Buddy iPhone / Apple Watch 伴侣 App——Live Activity / 灵动岛 / 锁屏 / 待机显示，Mac 端可选开启镜像广播（默认关闭）(#218)
 - 新增 Pi / Oh My Pi 会话支持，配专属吉祥物 (#222)
 - 新增 Google Antigravity（基于 Gemini）hooks 支持，作为独立 agent 来源 (#215)
 - 识别 Superset 终端会话（窗口级聚焦；Superset 未提供单 tab 聚焦接口）(#213)
@@ -177,7 +197,7 @@
 - Make auto-approve tools configurable in Settings; default no longer auto-approves `ExitPlanMode` so plan-mode exit prompts an approval dialog (#126)
 - Fix TraeCli YAML hook injection corruption on mixed indentation; preserve user comments via surgical merge (#122)
 - Respect `$CODEX_HOME` in codex auto-config (local + ssh) (#129)
-- Add WorkBuddy bundle ID for one-click jump from CodeIsland (#130)
+- Add WorkBuddy bundle ID for one-click jump from CrewDeck (#130)
 - Fix remote SSH sessions being force-flipped to idle on local timeout (#121)
 - Fix Ghostty click-to-jump no-op via System Events Accessibility fallback (#84)
 - Fix Terminal.app: minimized window not raising + multi-tab clicks all jumping to same tab (root cause: AppleScript `tty` variable shadowed Terminal.app's tab `tty` property) (#124)

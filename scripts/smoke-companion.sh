@@ -12,7 +12,7 @@ swift test --filter AppStatePrimarySourceTests
 swift build
 
 xcodebuild \
-  -project ios/CodeIslandCompanion/CodeIslandCompanion.xcodeproj \
-  -scheme CodeIslandCompanion \
+  -project ios/CrewDeckCompanion/CrewDeckCompanion.xcodeproj \
+  -scheme CrewDeckCompanion \
   -destination 'generic/platform=iOS' \
   build

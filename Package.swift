@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "CodeIsland",
+    name: "CrewDeck",
     platforms: [.macOS(.v14)],
     dependencies: [
         // Sparkle — auto-update framework. Pinned to 2.6+ for stable
@@ -12,38 +12,38 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "CodeIslandCore",
-            path: "Sources/CodeIslandCore"
+            name: "CrewDeckCore",
+            path: "Sources/CrewDeckCore"
         ),
         .executableTarget(
-            name: "CodeIsland",
+            name: "CrewDeck",
             dependencies: [
-                "CodeIslandCore",
+                "CrewDeckCore",
                 .product(name: "Sparkle", package: "Sparkle"),
                 .product(name: "Yams", package: "Yams"),
             ],
-            path: "Sources/CodeIsland",
+            path: "Sources/CrewDeck",
             resources: [
                 .copy("Resources")
             ]
         ),
         .executableTarget(
-            name: "codeisland-bridge",
-            dependencies: ["CodeIslandCore"],
-            path: "Sources/CodeIslandBridge"
+            name: "crewdeck-bridge",
+            dependencies: ["CrewDeckCore"],
+            path: "Sources/CrewDeckBridge"
         ),
         .testTarget(
-            name: "CodeIslandCoreTests",
-            dependencies: ["CodeIslandCore"],
-            path: "Tests/CodeIslandCoreTests"
+            name: "CrewDeckCoreTests",
+            dependencies: ["CrewDeckCore"],
+            path: "Tests/CrewDeckCoreTests"
         ),
         .testTarget(
-            name: "CodeIslandTests",
+            name: "CrewDeckTests",
             dependencies: [
-                "CodeIsland",
+                "CrewDeck",
                 .product(name: "Yams", package: "Yams"),
             ],
-            path: "Tests/CodeIslandTests"
+            path: "Tests/CrewDeckTests"
         ),
     ]
 )

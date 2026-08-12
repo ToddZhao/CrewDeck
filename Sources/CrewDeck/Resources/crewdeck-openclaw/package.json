@@ -1,0 +1,10 @@
+{
+  "name": "crewdeck",
+  "version": "1.0.0",
+  "description": "CrewDeck bridge plugin for OpenClaw",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  }
+}

@@ -3,21 +3,21 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleExecutable</key>
-	<string>CodeIsland</string>
+	<string>CrewDeck</string>
 	<key>CFBundleIconFile</key>
 	<string>AppIcon</string>
 	<key>CFBundleIconName</key>
 	<string>AppIcon</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.codeisland.app</string>
+	<string>com.crewdeck.app</string>
 	<key>CFBundleName</key>
-	<string>CodeIsland</string>
+	<string>CrewDeck</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.31</string>
+	<string>1.0.0</string>
 	<key>CFBundleVersion</key>
-	<string>1.0.31</string>
+	<string>1.0.0</string>
 	<key>LSUIElement</key>
 	<true/>
 	<key>NSAppTransportSecurity</key>
@@ -26,23 +26,23 @@
 		<true/>
 	</dict>
 	<key>NSAppleEventsUsageDescription</key>
-	<string>CodeIsland needs to control terminal apps to jump to the correct window and tab when you click a session.</string>
+	<string>CrewDeck needs to control terminal apps to jump to the correct window and tab when you click a session.</string>
 	<key>NSBluetoothAlwaysUsageDescription</key>
-	<string>CodeIsland uses Bluetooth to mirror the island onto Buddy.</string>
+	<string>CrewDeck uses Bluetooth to mirror the island onto Buddy.</string>
 	<key>NSBonjourServices</key>
 	<array>
-		<string>_codeisland._tcp</string>
+		<string>_crewdeck._tcp</string>
 	</array>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>CodeIsland advertises itself on the local network so iPhone can mirror the island state.</string>
+	<string>CrewDeck advertises itself on the local network so iPhone can mirror the island state.</string>
 	<key>SUAutomaticallyUpdate</key>
 	<false/>
 	<key>SUEnableAutomaticChecks</key>
 	<true/>
 	<key>SUFeedURL</key>
-	<string>https://raw.githubusercontent.com/wxtsky/CodeIsland/main/appcast.xml</string>
+	<string>https://raw.githubusercontent.com/ToddZhao/CrewDeck/main/appcast.xml</string>
 	<key>SUPublicEDKey</key>
-	<string>oqLtx5s2hc8Xgsp4rEuTwnQ8UGRT4ma4tjlf+1i3YHA=</string>
+	<string>JV+wB4gBngeBennfBWMsYCzjDV50SUWBkWJjoZ1nz7k=</string>
 	<key>SUScheduledCheckInterval</key>
 	<integer>14400</integer>
 </dict>

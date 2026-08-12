@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct CodeIslandCompanionApp: App {
+struct CrewDeckCompanionApp: App {
     @StateObject private var connection: CompanionConnection
     @StateObject private var liveActivity: LiveActivityController
     @Environment(\.scenePhase) private var scenePhase
@@ -42,7 +42,7 @@ struct CodeIslandCompanionApp: App {
         liveActivity: LiveActivityController
     ) {
         let arguments = ProcessInfo.processInfo.arguments
-        guard arguments.contains("-CodeIslandCompanionSmokeLiveActivity") else { return }
+        guard arguments.contains("-CrewDeckCompanionSmokeLiveActivity") else { return }
 
         Task { @MainActor in
             try? await Task.sleep(nanoseconds: 700_000_000)
@@ -50,7 +50,7 @@ struct CodeIslandCompanionApp: App {
                 liveActivity.startOrUpdate(with: state)
             }
 
-            guard let flagIndex = arguments.firstIndex(of: "-CodeIslandCompanionSmokeDelayedState"),
+            guard let flagIndex = arguments.firstIndex(of: "-CrewDeckCompanionSmokeDelayedState"),
                   arguments.indices.contains(flagIndex + 1)
             else { return }
 

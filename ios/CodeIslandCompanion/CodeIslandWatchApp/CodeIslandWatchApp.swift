@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct CodeIslandWatchApp: App {
+struct CrewDeckWatchApp: App {
     @StateObject private var connection = WatchConnection()
 
     var body: some Scene {

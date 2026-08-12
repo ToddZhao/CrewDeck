@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0190F180CA1516FF19DE1D09 /* CodeIslandActivityState+Payload.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9F350CB2292BF84421D9BD4 /* CodeIslandActivityState+Payload.swift */; };
+		0190F180CA1516FF19DE1D09 /* CrewDeckActivityState+Payload.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9F350CB2292BF84421D9BD4 /* CrewDeckActivityState+Payload.swift */; };
 		066BAB67FFF6698F1AA3A05A /* MascotMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77D70D07D1A0B8E65A8B9C66 /* MascotMotion.swift */; };
 		081C2F1FD8D9D8DCCE0D34CB /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83800637B7C6322D5633FD36 /* L10n.swift */; };
 		08D3B08488A688EBD7DA59B3 /* WatchConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333CBB203CC901B5FFE12BFD /* WatchConnection.swift */; };
@@ -15,7 +15,7 @@
 		17193B5CDD14E270C08D8BA7 /* CompanionDisplayText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4708FC8D74184A554015C647 /* CompanionDisplayText.swift */; };
 		1A9B2D28C0B651802CC22E46 /* AntiGravityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312741CE7E44499956C35C45 /* AntiGravityView.swift */; };
 		1AF542E5FAA3BB93A6F11100 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B23882298428AF63A26BAE4E /* Assets.xcassets */; };
-		1B9E327493AEBEDF3E0511C6 /* CodeIslandCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8843E069F081B15AE433EA8D /* CodeIslandCompanionApp.swift */; };
+		1B9E327493AEBEDF3E0511C6 /* CrewDeckCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8843E069F081B15AE433EA8D /* CrewDeckCompanionApp.swift */; };
 		1CE1FA4AF1409D284488CC98 /* OpenCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F0ECA53BBAD64BA8C9771F /* OpenCodeView.swift */; };
 		2432ED91DABE20F4D4BEE97B /* CursorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A637A87231D2C2493FF97990 /* CursorView.swift */; };
 		2A6065473519A66446A555CB /* CopilotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F7787F642A8E89A5AA5FFFC /* CopilotView.swift */; };
@@ -23,7 +23,7 @@
 		3235DBD0E8E40BAF3ABC7CB2 /* AntiGravityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312741CE7E44499956C35C45 /* AntiGravityView.swift */; };
 		34BC4A9556FAE0A7893901BB /* StepFunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB1A12DC31BC8AC80FFB96D8 /* StepFunView.swift */; };
 		360FEB3C9F4DA28284E96288 /* PixelCharacterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6345881A14A90FBB79C7453 /* PixelCharacterView.swift */; };
-		3942DC95ED8F566BE7D6D8B5 /* CodeIslandWatchStatusWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734B6802145F7FAF30E9548F /* CodeIslandWatchStatusWidget.swift */; };
+		3942DC95ED8F566BE7D6D8B5 /* CrewDeckWatchStatusWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734B6802145F7FAF30E9548F /* CrewDeckWatchStatusWidget.swift */; };
 		396FBAE8C75D88E0A0DAFAFC /* SharedMascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18FD5E698E776728E6018927 /* SharedMascotView.swift */; };
 		39F79F8253CF95E70563A097 /* WatchStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDD1EEEF11FA911FA8E42BF /* WatchStateStore.swift */; };
 		3AEB7FB2BC4A5B04E4FE6FEB /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 030876B03E408787BD569C05 /* LiveActivityController.swift */; };
@@ -42,7 +42,7 @@
 		5CC36A8128BA65E2481142C1 /* WorkBuddyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F91D3F784C8F89A31E63158 /* WorkBuddyView.swift */; };
 		60EDB1D15F768EF9BEA51D31 /* OpenCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F0ECA53BBAD64BA8C9771F /* OpenCodeView.swift */; };
 		6123D11F09A767D4AFDA5AD3 /* GeminiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CA2D1F95A933787580CCAA6 /* GeminiView.swift */; };
-		61B79FD49393B5E3C7BEEF3B /* CodeIslandWatchApp.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F40F9340746E45E572758656 /* CodeIslandWatchApp.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		61B79FD49393B5E3C7BEEF3B /* CrewDeckWatchApp.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F40F9340746E45E572758656 /* CrewDeckWatchApp.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		61E65895CCEBAD88E0183D08 /* StepFunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB1A12DC31BC8AC80FFB96D8 /* StepFunView.swift */; };
 		632DF62531C30A5489CE9819 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DE41181FECB15FC695E14CCA /* LaunchScreen.storyboard */; };
 		6449EF8FC0C32176FBF40393 /* OpenCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F0ECA53BBAD64BA8C9771F /* OpenCodeView.swift */; };
@@ -53,7 +53,7 @@
 		740A096612F9E66F04D7A29C /* WatchStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDD1EEEF11FA911FA8E42BF /* WatchStateStore.swift */; };
 		756DC3DF126278851C03BD1D /* ClineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F96CB90CA9C700A293F0F841 /* ClineView.swift */; };
 		77548822FFD6282873D688CC /* StandByLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 683697BA44F284DC6FFD36DA /* StandByLayoutTests.swift */; };
-		786E71DFAABF2A42048E9091 /* CodeIslandCompanionWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1CD9F5E97A2CDBC4E3F54478 /* CodeIslandCompanionWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		786E71DFAABF2A42048E9091 /* CrewDeckCompanionWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1CD9F5E97A2CDBC4E3F54478 /* CrewDeckCompanionWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7881FAFAE3BB0A5F0644BED2 /* HermesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE12267AF913F735B14B643A /* HermesView.swift */; };
 		79A66F8039924CB94EEC67AD /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3FB3EF0A4912EE483D702CF6 /* WatchConnectivity.framework */; };
 		7A38FC2E94CEEF42CAB46B3C /* MascotTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D972640FA1E9018DDC125FAD /* MascotTimeline.swift */; };
@@ -72,7 +72,7 @@
 		977FDE1B19E4DF1F5985EC0D /* QoderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5393F6AABCBEEDA6A832553 /* QoderView.swift */; };
 		98F5D1DDE415B3BAFA0A74F1 /* DroidView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E1D4BD6D6F35284006F9354 /* DroidView.swift */; };
 		9ABC3282EABFDAE28BE3F6C3 /* CursorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A637A87231D2C2493FF97990 /* CursorView.swift */; };
-		9C43FBF323733C72F963E4EE /* CodeIslandCompanionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D78FA9B17D5BB160C8E714F6 /* CodeIslandCompanionUITests.swift */; };
+		9C43FBF323733C72F963E4EE /* CrewDeckCompanionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D78FA9B17D5BB160C8E714F6 /* CrewDeckCompanionUITests.swift */; };
 		9C5B16C59B32BABAAB34FF08 /* DexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6470A3909D478701A3B07E5 /* DexView.swift */; };
 		9D1C23A1416E439793C21679 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83800637B7C6322D5633FD36 /* L10n.swift */; };
 		9D46FD32389C4AEC2A839727 /* TraeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7D0B4EC41F3FEC24838746 /* TraeView.swift */; };
@@ -81,7 +81,7 @@
 		A19C06D932D5A5FE5DF0D513 /* QwenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4978BAC1D31033F1CFFA542C /* QwenView.swift */; };
 		A222A1FE3D8DE22EC847A92A /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83800637B7C6322D5633FD36 /* L10n.swift */; };
 		A370B957E19B18B5121C92B4 /* SharedMascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18FD5E698E776728E6018927 /* SharedMascotView.swift */; };
-		A52DA811D5FA84CF55DE9E9E /* CodeIslandWatchWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = CABFFE00C7B98F6A46DB0ECA /* CodeIslandWatchWidgetBundle.swift */; };
+		A52DA811D5FA84CF55DE9E9E /* CrewDeckWatchWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = CABFFE00C7B98F6A46DB0ECA /* CrewDeckWatchWidgetBundle.swift */; };
 		A6EAB4F70D77D31647CAE26E /* CursorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A637A87231D2C2493FF97990 /* CursorView.swift */; };
 		A83B38DDC3F15F01EA589239 /* WatchContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFECA3B58A8F5B7D80676BF /* WatchContentView.swift */; };
 		AB197B458D906CA80DE838DD /* StandByLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F1C7AD9BDAF97493D0648FE /* StandByLayout.swift */; };
@@ -105,9 +105,9 @@
 		CC8BFCADB0C71D1EC54DCD50 /* StandByLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F1C7AD9BDAF97493D0648FE /* StandByLayout.swift */; };
 		CD4FAD4958AD915D8E759FFB /* OpenCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F0ECA53BBAD64BA8C9771F /* OpenCodeView.swift */; };
 		D37C3157D91B8B67E80B095D /* WatchStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDD1EEEF11FA911FA8E42BF /* WatchStateStore.swift */; };
-		D47274A29745CA64E55F1C21 /* CodeIslandActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA23CC7B351415E136CC947 /* CodeIslandActivityAttributes.swift */; };
+		D47274A29745CA64E55F1C21 /* CrewDeckActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA23CC7B351415E136CC947 /* CrewDeckActivityAttributes.swift */; };
 		D5F811823EDFED9541402681 /* QwenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4978BAC1D31033F1CFFA542C /* QwenView.swift */; };
-		D6346705BBF85F63A3C032D8 /* CodeIslandCompanionWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 014DEC37F3B34948F2B630E4 /* CodeIslandCompanionWidgetBundle.swift */; };
+		D6346705BBF85F63A3C032D8 /* CrewDeckCompanionWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 014DEC37F3B34948F2B630E4 /* CrewDeckCompanionWidgetBundle.swift */; };
 		D9069411705F24ADDA7C573F /* WorkBuddyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F91D3F784C8F89A31E63158 /* WorkBuddyView.swift */; };
 		D91E181A929AA9ED8ABEE03E /* AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D6BFE9B5287EE06D2FB3938 /* AppIntents.framework */; };
 		DEACE91A83CD52B2B6394CC9 /* DroidView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E1D4BD6D6F35284006F9354 /* DroidView.swift */; };
@@ -115,13 +115,13 @@
 		DF8181D3224DFA462CB9E0FA /* TraeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7D0B4EC41F3FEC24838746 /* TraeView.swift */; };
 		E012D38D806F5AC2F22D569F /* SharedMascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18FD5E698E776728E6018927 /* SharedMascotView.swift */; };
 		E04C1A6FD543058CDBC1754B /* KimiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53EE587DE1B0740F9A5B0B19 /* KimiView.swift */; };
-		E15456F718660AE320B7F65F /* CodeIslandLiveActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1079D20C61C1AF51C7F24A /* CodeIslandLiveActivityWidget.swift */; };
+		E15456F718660AE320B7F65F /* CrewDeckLiveActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1079D20C61C1AF51C7F24A /* CrewDeckLiveActivityWidget.swift */; };
 		E35A6938CFF1C6DA6BBE6B3B /* CompanionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78474E5ED47A37C22FB49F33 /* CompanionModels.swift */; };
-		EB02F7CC8391BFB931BE0421 /* CodeIslandWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E248E1F7A7695B40CE083370 /* CodeIslandWatchApp.swift */; };
+		EB02F7CC8391BFB931BE0421 /* CrewDeckWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E248E1F7A7695B40CE083370 /* CrewDeckWatchApp.swift */; };
 		EB3D23EDE1100113E8909302 /* ClineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F96CB90CA9C700A293F0F841 /* ClineView.swift */; };
-		EC22CA87FDA68D8875939E1B /* CodeIslandWatchWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AB36FBACC9BA81390F2EC8BE /* CodeIslandWatchWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EC22CA87FDA68D8875939E1B /* CrewDeckWatchWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AB36FBACC9BA81390F2EC8BE /* CrewDeckWatchWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		ED41E65AAA673D9FBFD48377 /* CompanionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78474E5ED47A37C22FB49F33 /* CompanionModels.swift */; };
-		EF55FCB89771F97175749ECF /* CodeIslandActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA23CC7B351415E136CC947 /* CodeIslandActivityAttributes.swift */; };
+		EF55FCB89771F97175749ECF /* CrewDeckActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA23CC7B351415E136CC947 /* CrewDeckActivityAttributes.swift */; };
 		F29B008893CA6F336BE93A42 /* DexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6470A3909D478701A3B07E5 /* DexView.swift */; };
 		F2A37C4EDA80546E6307A8D6 /* CompanionBluetoothCentral.swift in Sources */ = {isa = PBXBuildFile; fileRef = 827D708763E7622166DF3F8B /* CompanionBluetoothCentral.swift */; };
 		F6A28D1C6855BA337D8076F8 /* HermesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE12267AF913F735B14B643A /* HermesView.swift */; };
@@ -141,28 +141,28 @@
 			containerPortal = C86DC231658B41C7E38FF15A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 98B3A00FDF4C8093790E92A5;
-			remoteInfo = CodeIslandCompanionWidget;
+			remoteInfo = CrewDeckCompanionWidget;
 		};
 		77D846086AB64AFE3A38762C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = C86DC231658B41C7E38FF15A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = F17F6C4FF2B113739CD23B46;
-			remoteInfo = CodeIslandWatchApp;
+			remoteInfo = CrewDeckWatchApp;
 		};
 		BB58FA90F24E52E7796C4B5E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = C86DC231658B41C7E38FF15A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = F3973306BF558558774D5BD7;
-			remoteInfo = CodeIslandCompanion;
+			remoteInfo = CrewDeckCompanion;
 		};
 		CC09B6A7376464EE68BAEABC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = C86DC231658B41C7E38FF15A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 4BABFBE7E8161A80EA5F2EF8;
-			remoteInfo = CodeIslandWatchWidget;
+			remoteInfo = CrewDeckWatchWidget;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -173,7 +173,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				EC22CA87FDA68D8875939E1B /* CodeIslandWatchWidget.appex in Embed Foundation Extensions */,
+				EC22CA87FDA68D8875939E1B /* CrewDeckWatchWidget.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -184,7 +184,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				786E71DFAABF2A42048E9091 /* CodeIslandCompanionWidget.appex in Embed Foundation Extensions */,
+				786E71DFAABF2A42048E9091 /* CrewDeckCompanionWidget.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -195,7 +195,7 @@
 			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
 			dstSubfolderSpec = 16;
 			files = (
-				61B79FD49393B5E3C7BEEF3B /* CodeIslandWatchApp.app in Embed Watch Content */,
+				61B79FD49393B5E3C7BEEF3B /* CrewDeckWatchApp.app in Embed Watch Content */,
 			);
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -203,14 +203,14 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		014DEC37F3B34948F2B630E4 /* CodeIslandCompanionWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandCompanionWidgetBundle.swift; sourceTree = "<group>"; };
+		014DEC37F3B34948F2B630E4 /* CrewDeckCompanionWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckCompanionWidgetBundle.swift; sourceTree = "<group>"; };
 		030876B03E408787BD569C05 /* LiveActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityController.swift; sourceTree = "<group>"; };
-		0A1079D20C61C1AF51C7F24A /* CodeIslandLiveActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandLiveActivityWidget.swift; sourceTree = "<group>"; };
+		0A1079D20C61C1AF51C7F24A /* CrewDeckLiveActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckLiveActivityWidget.swift; sourceTree = "<group>"; };
 		0A7D0B4EC41F3FEC24838746 /* TraeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraeView.swift; sourceTree = "<group>"; };
 		0CD94C0DFD8C9C1E2D0FA2CD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		0E1D4BD6D6F35284006F9354 /* DroidView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DroidView.swift; sourceTree = "<group>"; };
 		18FD5E698E776728E6018927 /* SharedMascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedMascotView.swift; sourceTree = "<group>"; };
-		1CD9F5E97A2CDBC4E3F54478 /* CodeIslandCompanionWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = CodeIslandCompanionWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CD9F5E97A2CDBC4E3F54478 /* CrewDeckCompanionWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = CrewDeckCompanionWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D6BFE9B5287EE06D2FB3938 /* AppIntents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppIntents.framework; path = System/Library/Frameworks/AppIntents.framework; sourceTree = SDKROOT; };
 		23F0ECA53BBAD64BA8C9771F /* OpenCodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenCodeView.swift; sourceTree = "<group>"; };
 		2F1C7AD9BDAF97493D0648FE /* StandByLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandByLayout.swift; sourceTree = "<group>"; };
@@ -218,16 +218,16 @@
 		333CBB203CC901B5FFE12BFD /* WatchConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnection.swift; sourceTree = "<group>"; };
 		3FB3EF0A4912EE483D702CF6 /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
 		4708FC8D74184A554015C647 /* CompanionDisplayText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionDisplayText.swift; sourceTree = "<group>"; };
-		479C70CE85849FBC511B7038 /* CodeIslandWatchApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CodeIslandWatchApp.entitlements; sourceTree = "<group>"; };
+		479C70CE85849FBC511B7038 /* CrewDeckWatchApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CrewDeckWatchApp.entitlements; sourceTree = "<group>"; };
 		4978BAC1D31033F1CFFA542C /* QwenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QwenView.swift; sourceTree = "<group>"; };
 		4BEF873F784144B4F199E878 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		4F91D3F784C8F89A31E63158 /* WorkBuddyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkBuddyView.swift; sourceTree = "<group>"; };
 		53EE587DE1B0740F9A5B0B19 /* KimiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiView.swift; sourceTree = "<group>"; };
 		5F8B728EC484A892286E9460 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		6516178F733B86DDF5CD26E0 /* CodeIslandCompanionUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CodeIslandCompanionUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6516178F733B86DDF5CD26E0 /* CrewDeckCompanionUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CrewDeckCompanionUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		683697BA44F284DC6FFD36DA /* StandByLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandByLayoutTests.swift; sourceTree = "<group>"; };
 		6BFECA3B58A8F5B7D80676BF /* WatchContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchContentView.swift; sourceTree = "<group>"; };
-		734B6802145F7FAF30E9548F /* CodeIslandWatchStatusWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandWatchStatusWidget.swift; sourceTree = "<group>"; };
+		734B6802145F7FAF30E9548F /* CrewDeckWatchStatusWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckWatchStatusWidget.swift; sourceTree = "<group>"; };
 		75853758A7901DF914ACEB33 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		77D70D07D1A0B8E65A8B9C66 /* MascotMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MascotMotion.swift; sourceTree = "<group>"; };
 		78474E5ED47A37C22FB49F33 /* CompanionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionModels.swift; sourceTree = "<group>"; };
@@ -236,32 +236,32 @@
 		827D708763E7622166DF3F8B /* CompanionBluetoothCentral.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionBluetoothCentral.swift; sourceTree = "<group>"; };
 		83800637B7C6322D5633FD36 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
 		83B07028BAA056A1DA7C7791 /* BuddyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuddyView.swift; sourceTree = "<group>"; };
-		8843E069F081B15AE433EA8D /* CodeIslandCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandCompanionApp.swift; sourceTree = "<group>"; };
-		9A2B84F4F96272BE5A760B08 /* CodeIslandCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CodeIslandCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8843E069F081B15AE433EA8D /* CrewDeckCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckCompanionApp.swift; sourceTree = "<group>"; };
+		9A2B84F4F96272BE5A760B08 /* CrewDeckCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CrewDeckCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A637A87231D2C2493FF97990 /* CursorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CursorView.swift; sourceTree = "<group>"; };
 		A6470A3909D478701A3B07E5 /* DexView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DexView.swift; sourceTree = "<group>"; };
-		AB36FBACC9BA81390F2EC8BE /* CodeIslandWatchWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CodeIslandWatchWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		AC142A70E79612F32AF08DF2 /* CodeIslandWatchWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CodeIslandWatchWidget.entitlements; sourceTree = "<group>"; };
+		AB36FBACC9BA81390F2EC8BE /* CrewDeckWatchWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CrewDeckWatchWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC142A70E79612F32AF08DF2 /* CrewDeckWatchWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CrewDeckWatchWidget.entitlements; sourceTree = "<group>"; };
 		B23882298428AF63A26BAE4E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		BCA23CC7B351415E136CC947 /* CodeIslandActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandActivityAttributes.swift; sourceTree = "<group>"; };
+		BCA23CC7B351415E136CC947 /* CrewDeckActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckActivityAttributes.swift; sourceTree = "<group>"; };
 		BE12267AF913F735B14B643A /* HermesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HermesView.swift; sourceTree = "<group>"; };
 		C447CA887768996E48D76A78 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		C5393F6AABCBEEDA6A832553 /* QoderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QoderView.swift; sourceTree = "<group>"; };
 		C6345881A14A90FBB79C7453 /* PixelCharacterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelCharacterView.swift; sourceTree = "<group>"; };
-		CABFFE00C7B98F6A46DB0ECA /* CodeIslandWatchWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandWatchWidgetBundle.swift; sourceTree = "<group>"; };
+		CABFFE00C7B98F6A46DB0ECA /* CrewDeckWatchWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckWatchWidgetBundle.swift; sourceTree = "<group>"; };
 		CCDD1EEEF11FA911FA8E42BF /* WatchStateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchStateStore.swift; sourceTree = "<group>"; };
 		D2A2C29C635BC87419FDED7F /* CompanionMascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionMascotView.swift; sourceTree = "<group>"; };
-		D78FA9B17D5BB160C8E714F6 /* CodeIslandCompanionUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandCompanionUITests.swift; sourceTree = "<group>"; };
+		D78FA9B17D5BB160C8E714F6 /* CrewDeckCompanionUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckCompanionUITests.swift; sourceTree = "<group>"; };
 		D85F2D481FDAD5D904A0F3E5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D972640FA1E9018DDC125FAD /* MascotTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MascotTimeline.swift; sourceTree = "<group>"; };
 		DE41181FECB15FC695E14CCA /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		E05B0003068A33631114C79F /* CompanionConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionConnection.swift; sourceTree = "<group>"; };
-		E248E1F7A7695B40CE083370 /* CodeIslandWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIslandWatchApp.swift; sourceTree = "<group>"; };
+		E248E1F7A7695B40CE083370 /* CrewDeckWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewDeckWatchApp.swift; sourceTree = "<group>"; };
 		E766978AB60149BF2A008DF4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		ED3A7210B0F1BDDB7803D970 /* WatchBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchBridge.swift; sourceTree = "<group>"; };
-		F40F9340746E45E572758656 /* CodeIslandWatchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CodeIslandWatchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F40F9340746E45E572758656 /* CrewDeckWatchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CrewDeckWatchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F96CB90CA9C700A293F0F841 /* ClineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClineView.swift; sourceTree = "<group>"; };
-		F9F350CB2292BF84421D9BD4 /* CodeIslandActivityState+Payload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CodeIslandActivityState+Payload.swift"; sourceTree = "<group>"; };
+		F9F350CB2292BF84421D9BD4 /* CrewDeckActivityState+Payload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CrewDeckActivityState+Payload.swift"; sourceTree = "<group>"; };
 		FB1A12DC31BC8AC80FFB96D8 /* StepFunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepFunView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -286,20 +286,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0A19C73F7436290AB43A0733 /* CodeIslandCompanionWidget */ = {
+		0A19C73F7436290AB43A0733 /* CrewDeckCompanionWidget */ = {
 			isa = PBXGroup;
 			children = (
-				014DEC37F3B34948F2B630E4 /* CodeIslandCompanionWidgetBundle.swift */,
-				0A1079D20C61C1AF51C7F24A /* CodeIslandLiveActivityWidget.swift */,
+				014DEC37F3B34948F2B630E4 /* CrewDeckCompanionWidgetBundle.swift */,
+				0A1079D20C61C1AF51C7F24A /* CrewDeckLiveActivityWidget.swift */,
 				5F8B728EC484A892286E9460 /* Info.plist */,
 			);
-			path = CodeIslandCompanionWidget;
+			path = CrewDeckCompanionWidget;
 			sourceTree = "<group>";
 		};
 		4B5DC446285A66B2D47E6894 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
-				BCA23CC7B351415E136CC947 /* CodeIslandActivityAttributes.swift */,
+				BCA23CC7B351415E136CC947 /* CrewDeckActivityAttributes.swift */,
 				4708FC8D74184A554015C647 /* CompanionDisplayText.swift */,
 				83800637B7C6322D5633FD36 /* L10n.swift */,
 				18FD5E698E776728E6018927 /* SharedMascotView.swift */,
@@ -317,12 +317,12 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		8190E5C61FF4340B8909CD4F /* CodeIslandCompanion */ = {
+		8190E5C61FF4340B8909CD4F /* CrewDeckCompanion */ = {
 			isa = PBXGroup;
 			children = (
 				D85F2D481FDAD5D904A0F3E5 /* Assets.xcassets */,
-				F9F350CB2292BF84421D9BD4 /* CodeIslandActivityState+Payload.swift */,
-				8843E069F081B15AE433EA8D /* CodeIslandCompanionApp.swift */,
+				F9F350CB2292BF84421D9BD4 /* CrewDeckActivityState+Payload.swift */,
+				8843E069F081B15AE433EA8D /* CrewDeckCompanionApp.swift */,
 				827D708763E7622166DF3F8B /* CompanionBluetoothCentral.swift */,
 				E05B0003068A33631114C79F /* CompanionConnection.swift */,
 				D2A2C29C635BC87419FDED7F /* CompanionMascotView.swift */,
@@ -335,10 +335,10 @@
 				2F1C7AD9BDAF97493D0648FE /* StandByLayout.swift */,
 				ED3A7210B0F1BDDB7803D970 /* WatchBridge.swift */,
 			);
-			path = CodeIslandCompanion;
+			path = CrewDeckCompanion;
 			sourceTree = "<group>";
 		};
-		8CBE327D4E5991FEA8BFCA41 /* CodeIsland */ = {
+		8CBE327D4E5991FEA8BFCA41 /* CrewDeck */ = {
 			isa = PBXGroup;
 			children = (
 				312741CE7E44499956C35C45 /* AntiGravityView.swift */,
@@ -361,64 +361,64 @@
 				0A7D0B4EC41F3FEC24838746 /* TraeView.swift */,
 				4F91D3F784C8F89A31E63158 /* WorkBuddyView.swift */,
 			);
-			name = CodeIsland;
-			path = ../../Sources/CodeIsland;
+			name = CrewDeck;
+			path = ../../Sources/CrewDeck;
 			sourceTree = "<group>";
 		};
 		B7C74B58379C162633B0AB71 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9A2B84F4F96272BE5A760B08 /* CodeIslandCompanion.app */,
-				6516178F733B86DDF5CD26E0 /* CodeIslandCompanionUITests.xctest */,
-				1CD9F5E97A2CDBC4E3F54478 /* CodeIslandCompanionWidget.appex */,
-				F40F9340746E45E572758656 /* CodeIslandWatchApp.app */,
-				AB36FBACC9BA81390F2EC8BE /* CodeIslandWatchWidget.appex */,
+				9A2B84F4F96272BE5A760B08 /* CrewDeckCompanion.app */,
+				6516178F733B86DDF5CD26E0 /* CrewDeckCompanionUITests.xctest */,
+				1CD9F5E97A2CDBC4E3F54478 /* CrewDeckCompanionWidget.appex */,
+				F40F9340746E45E572758656 /* CrewDeckWatchApp.app */,
+				AB36FBACC9BA81390F2EC8BE /* CrewDeckWatchWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		BBFFC1A4861C007150572AB1 /* CodeIslandWatchWidget */ = {
+		BBFFC1A4861C007150572AB1 /* CrewDeckWatchWidget */ = {
 			isa = PBXGroup;
 			children = (
-				734B6802145F7FAF30E9548F /* CodeIslandWatchStatusWidget.swift */,
-				AC142A70E79612F32AF08DF2 /* CodeIslandWatchWidget.entitlements */,
-				CABFFE00C7B98F6A46DB0ECA /* CodeIslandWatchWidgetBundle.swift */,
+				734B6802145F7FAF30E9548F /* CrewDeckWatchStatusWidget.swift */,
+				AC142A70E79612F32AF08DF2 /* CrewDeckWatchWidget.entitlements */,
+				CABFFE00C7B98F6A46DB0ECA /* CrewDeckWatchWidgetBundle.swift */,
 				75853758A7901DF914ACEB33 /* Info.plist */,
 			);
-			path = CodeIslandWatchWidget;
+			path = CrewDeckWatchWidget;
 			sourceTree = "<group>";
 		};
-		D1C2C4106702CD8D64FF8467 /* CodeIslandWatchApp */ = {
+		D1C2C4106702CD8D64FF8467 /* CrewDeckWatchApp */ = {
 			isa = PBXGroup;
 			children = (
 				B23882298428AF63A26BAE4E /* Assets.xcassets */,
-				479C70CE85849FBC511B7038 /* CodeIslandWatchApp.entitlements */,
-				E248E1F7A7695B40CE083370 /* CodeIslandWatchApp.swift */,
+				479C70CE85849FBC511B7038 /* CrewDeckWatchApp.entitlements */,
+				E248E1F7A7695B40CE083370 /* CrewDeckWatchApp.swift */,
 				4BEF873F784144B4F199E878 /* Info.plist */,
 				333CBB203CC901B5FFE12BFD /* WatchConnection.swift */,
 				6BFECA3B58A8F5B7D80676BF /* WatchContentView.swift */,
 			);
-			path = CodeIslandWatchApp;
+			path = CrewDeckWatchApp;
 			sourceTree = "<group>";
 		};
-		D46B227CDC7966021E3773E0 /* CodeIslandCompanionUITests */ = {
+		D46B227CDC7966021E3773E0 /* CrewDeckCompanionUITests */ = {
 			isa = PBXGroup;
 			children = (
-				D78FA9B17D5BB160C8E714F6 /* CodeIslandCompanionUITests.swift */,
+				D78FA9B17D5BB160C8E714F6 /* CrewDeckCompanionUITests.swift */,
 				683697BA44F284DC6FFD36DA /* StandByLayoutTests.swift */,
 			);
-			path = CodeIslandCompanionUITests;
+			path = CrewDeckCompanionUITests;
 			sourceTree = "<group>";
 		};
 		D4F4B4DFF32FD06A20C575CA = {
 			isa = PBXGroup;
 			children = (
-				8CBE327D4E5991FEA8BFCA41 /* CodeIsland */,
-				8190E5C61FF4340B8909CD4F /* CodeIslandCompanion */,
-				D46B227CDC7966021E3773E0 /* CodeIslandCompanionUITests */,
-				0A19C73F7436290AB43A0733 /* CodeIslandCompanionWidget */,
-				D1C2C4106702CD8D64FF8467 /* CodeIslandWatchApp */,
-				BBFFC1A4861C007150572AB1 /* CodeIslandWatchWidget */,
+				8CBE327D4E5991FEA8BFCA41 /* CrewDeck */,
+				8190E5C61FF4340B8909CD4F /* CrewDeckCompanion */,
+				D46B227CDC7966021E3773E0 /* CrewDeckCompanionUITests */,
+				0A19C73F7436290AB43A0733 /* CrewDeckCompanionWidget */,
+				D1C2C4106702CD8D64FF8467 /* CrewDeckWatchApp */,
+				BBFFC1A4861C007150572AB1 /* CrewDeckWatchWidget */,
 				4B5DC446285A66B2D47E6894 /* Shared */,
 				591F9D78369A6A5807FCBD6A /* Frameworks */,
 				B7C74B58379C162633B0AB71 /* Products */,
@@ -428,9 +428,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4BABFBE7E8161A80EA5F2EF8 /* CodeIslandWatchWidget */ = {
+		4BABFBE7E8161A80EA5F2EF8 /* CrewDeckWatchWidget */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6EC8AA2EC70B9F71655FCE14 /* Build configuration list for PBXNativeTarget "CodeIslandWatchWidget" */;
+			buildConfigurationList = 6EC8AA2EC70B9F71655FCE14 /* Build configuration list for PBXNativeTarget "CrewDeckWatchWidget" */;
 			buildPhases = (
 				296F4DE5CBBAABDA9D12F08E /* Sources */,
 			);
@@ -438,16 +438,16 @@
 			);
 			dependencies = (
 			);
-			name = CodeIslandWatchWidget;
+			name = CrewDeckWatchWidget;
 			packageProductDependencies = (
 			);
-			productName = CodeIslandWatchWidget;
-			productReference = AB36FBACC9BA81390F2EC8BE /* CodeIslandWatchWidget.appex */;
+			productName = CrewDeckWatchWidget;
+			productReference = AB36FBACC9BA81390F2EC8BE /* CrewDeckWatchWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		98B3A00FDF4C8093790E92A5 /* CodeIslandCompanionWidget */ = {
+		98B3A00FDF4C8093790E92A5 /* CrewDeckCompanionWidget */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8B1AD1C2E22A23BD4CDC2ACF /* Build configuration list for PBXNativeTarget "CodeIslandCompanionWidget" */;
+			buildConfigurationList = 8B1AD1C2E22A23BD4CDC2ACF /* Build configuration list for PBXNativeTarget "CrewDeckCompanionWidget" */;
 			buildPhases = (
 				36420257A13FEAE65757B716 /* Sources */,
 			);
@@ -455,16 +455,16 @@
 			);
 			dependencies = (
 			);
-			name = CodeIslandCompanionWidget;
+			name = CrewDeckCompanionWidget;
 			packageProductDependencies = (
 			);
-			productName = CodeIslandCompanionWidget;
-			productReference = 1CD9F5E97A2CDBC4E3F54478 /* CodeIslandCompanionWidget.appex */;
+			productName = CrewDeckCompanionWidget;
+			productReference = 1CD9F5E97A2CDBC4E3F54478 /* CrewDeckCompanionWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		B4BEC668A900808C83219452 /* CodeIslandCompanionUITests */ = {
+		B4BEC668A900808C83219452 /* CrewDeckCompanionUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A4CCE8D20BB83E3C61AE9D46 /* Build configuration list for PBXNativeTarget "CodeIslandCompanionUITests" */;
+			buildConfigurationList = A4CCE8D20BB83E3C61AE9D46 /* Build configuration list for PBXNativeTarget "CrewDeckCompanionUITests" */;
 			buildPhases = (
 				81C079406B4905958C6BCFAA /* Sources */,
 			);
@@ -473,16 +473,16 @@
 			dependencies = (
 				40E50F3A6C92EA7E62C7AF56 /* PBXTargetDependency */,
 			);
-			name = CodeIslandCompanionUITests;
+			name = CrewDeckCompanionUITests;
 			packageProductDependencies = (
 			);
-			productName = CodeIslandCompanionUITests;
-			productReference = 6516178F733B86DDF5CD26E0 /* CodeIslandCompanionUITests.xctest */;
+			productName = CrewDeckCompanionUITests;
+			productReference = 6516178F733B86DDF5CD26E0 /* CrewDeckCompanionUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
-		F17F6C4FF2B113739CD23B46 /* CodeIslandWatchApp */ = {
+		F17F6C4FF2B113739CD23B46 /* CrewDeckWatchApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 09A0F4469E3BEFC56AEA65DC /* Build configuration list for PBXNativeTarget "CodeIslandWatchApp" */;
+			buildConfigurationList = 09A0F4469E3BEFC56AEA65DC /* Build configuration list for PBXNativeTarget "CrewDeckWatchApp" */;
 			buildPhases = (
 				FC0EB1D4F9723FF36FD94260 /* Sources */,
 				118627E995B948F0A6FFAE99 /* Resources */,
@@ -494,16 +494,16 @@
 			dependencies = (
 				C5148171F25E135F3AB966AA /* PBXTargetDependency */,
 			);
-			name = CodeIslandWatchApp;
+			name = CrewDeckWatchApp;
 			packageProductDependencies = (
 			);
-			productName = CodeIslandWatchApp;
-			productReference = F40F9340746E45E572758656 /* CodeIslandWatchApp.app */;
+			productName = CrewDeckWatchApp;
+			productReference = F40F9340746E45E572758656 /* CrewDeckWatchApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		F3973306BF558558774D5BD7 /* CodeIslandCompanion */ = {
+		F3973306BF558558774D5BD7 /* CrewDeckCompanion */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = B1E48881EB1FEA099CD166C8 /* Build configuration list for PBXNativeTarget "CodeIslandCompanion" */;
+			buildConfigurationList = B1E48881EB1FEA099CD166C8 /* Build configuration list for PBXNativeTarget "CrewDeckCompanion" */;
 			buildPhases = (
 				26EBA7CC09FF3A74C1057A7A /* Sources */,
 				AB5C2542C8920112ACD66589 /* Resources */,
@@ -517,11 +517,11 @@
 				A2BC3F7D6ACCF66CA492DBC4 /* PBXTargetDependency */,
 				52309DAC5B9D99045DD350BC /* PBXTargetDependency */,
 			);
-			name = CodeIslandCompanion;
+			name = CrewDeckCompanion;
 			packageProductDependencies = (
 			);
-			productName = CodeIslandCompanion;
-			productReference = 9A2B84F4F96272BE5A760B08 /* CodeIslandCompanion.app */;
+			productName = CrewDeckCompanion;
+			productReference = 9A2B84F4F96272BE5A760B08 /* CrewDeckCompanion.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -556,7 +556,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 617E42F1DB082A010DA4EA86 /* Build configuration list for PBXProject "CodeIslandCompanion" */;
+			buildConfigurationList = 617E42F1DB082A010DA4EA86 /* Build configuration list for PBXProject "CrewDeckCompanion" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -571,11 +571,11 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				F3973306BF558558774D5BD7 /* CodeIslandCompanion */,
-				B4BEC668A900808C83219452 /* CodeIslandCompanionUITests */,
-				98B3A00FDF4C8093790E92A5 /* CodeIslandCompanionWidget */,
-				F17F6C4FF2B113739CD23B46 /* CodeIslandWatchApp */,
-				4BABFBE7E8161A80EA5F2EF8 /* CodeIslandWatchWidget */,
+				F3973306BF558558774D5BD7 /* CrewDeckCompanion */,
+				B4BEC668A900808C83219452 /* CrewDeckCompanionUITests */,
+				98B3A00FDF4C8093790E92A5 /* CrewDeckCompanionWidget */,
+				F17F6C4FF2B113739CD23B46 /* CrewDeckWatchApp */,
+				4BABFBE7E8161A80EA5F2EF8 /* CrewDeckWatchWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -609,9 +609,9 @@
 				F6BF2F0FBFE41711C6160DFE /* AntiGravityView.swift in Sources */,
 				FC9D256D2F2BC3010E633FBF /* BuddyView.swift in Sources */,
 				AF508E52E331531A53A2EA2B /* ClineView.swift in Sources */,
-				D47274A29745CA64E55F1C21 /* CodeIslandActivityAttributes.swift in Sources */,
-				0190F180CA1516FF19DE1D09 /* CodeIslandActivityState+Payload.swift in Sources */,
-				1B9E327493AEBEDF3E0511C6 /* CodeIslandCompanionApp.swift in Sources */,
+				D47274A29745CA64E55F1C21 /* CrewDeckActivityAttributes.swift in Sources */,
+				0190F180CA1516FF19DE1D09 /* CrewDeckActivityState+Payload.swift in Sources */,
+				1B9E327493AEBEDF3E0511C6 /* CrewDeckCompanionApp.swift in Sources */,
 				F2A37C4EDA80546E6307A8D6 /* CompanionBluetoothCentral.swift in Sources */,
 				C5A39883D2868CF21FDD3A15 /* CompanionConnection.swift in Sources */,
 				9F7CB1CDE599F3DF71E5738C /* CompanionDisplayText.swift in Sources */,
@@ -650,8 +650,8 @@
 				ABCA1FD581A1C3E2089F9540 /* AntiGravityView.swift in Sources */,
 				581D6458B7EF4DDD4D45E4D6 /* BuddyView.swift in Sources */,
 				F7141403977B0ACAA74FE90C /* ClineView.swift in Sources */,
-				3942DC95ED8F566BE7D6D8B5 /* CodeIslandWatchStatusWidget.swift in Sources */,
-				A52DA811D5FA84CF55DE9E9E /* CodeIslandWatchWidgetBundle.swift in Sources */,
+				3942DC95ED8F566BE7D6D8B5 /* CrewDeckWatchStatusWidget.swift in Sources */,
+				A52DA811D5FA84CF55DE9E9E /* CrewDeckWatchWidgetBundle.swift in Sources */,
 				59ABB512113F870A7896E879 /* CompanionDisplayText.swift in Sources */,
 				E35A6938CFF1C6DA6BBE6B3B /* CompanionModels.swift in Sources */,
 				2A6065473519A66446A555CB /* CopilotView.swift in Sources */,
@@ -683,9 +683,9 @@
 				1A9B2D28C0B651802CC22E46 /* AntiGravityView.swift in Sources */,
 				8087A336412F9084936AF405 /* BuddyView.swift in Sources */,
 				EB3D23EDE1100113E8909302 /* ClineView.swift in Sources */,
-				EF55FCB89771F97175749ECF /* CodeIslandActivityAttributes.swift in Sources */,
-				D6346705BBF85F63A3C032D8 /* CodeIslandCompanionWidgetBundle.swift in Sources */,
-				E15456F718660AE320B7F65F /* CodeIslandLiveActivityWidget.swift in Sources */,
+				EF55FCB89771F97175749ECF /* CrewDeckActivityAttributes.swift in Sources */,
+				D6346705BBF85F63A3C032D8 /* CrewDeckCompanionWidgetBundle.swift in Sources */,
+				E15456F718660AE320B7F65F /* CrewDeckLiveActivityWidget.swift in Sources */,
 				892225EA1A62EA16B21E2E36 /* CompanionDisplayText.swift in Sources */,
 				F894E1D744DA83959EB19554 /* CopilotView.swift in Sources */,
 				A6EAB4F70D77D31647CAE26E /* CursorView.swift in Sources */,
@@ -713,7 +713,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9C43FBF323733C72F963E4EE /* CodeIslandCompanionUITests.swift in Sources */,
+				9C43FBF323733C72F963E4EE /* CrewDeckCompanionUITests.swift in Sources */,
 				AB197B458D906CA80DE838DD /* StandByLayout.swift in Sources */,
 				77548822FFD6282873D688CC /* StandByLayoutTests.swift in Sources */,
 			);
@@ -726,7 +726,7 @@
 				3235DBD0E8E40BAF3ABC7CB2 /* AntiGravityView.swift in Sources */,
 				54D41F7821F5757358C1E651 /* BuddyView.swift in Sources */,
 				756DC3DF126278851C03BD1D /* ClineView.swift in Sources */,
-				EB02F7CC8391BFB931BE0421 /* CodeIslandWatchApp.swift in Sources */,
+				EB02F7CC8391BFB931BE0421 /* CrewDeckWatchApp.swift in Sources */,
 				17193B5CDD14E270C08D8BA7 /* CompanionDisplayText.swift in Sources */,
 				C49F2E33380EB15CF8874FC6 /* CompanionModels.swift in Sources */,
 				53AAA61D301B8A543539C4B2 /* CopilotView.swift in Sources */,
@@ -758,22 +758,22 @@
 /* Begin PBXTargetDependency section */
 		40E50F3A6C92EA7E62C7AF56 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = F3973306BF558558774D5BD7 /* CodeIslandCompanion */;
+			target = F3973306BF558558774D5BD7 /* CrewDeckCompanion */;
 			targetProxy = BB58FA90F24E52E7796C4B5E /* PBXContainerItemProxy */;
 		};
 		52309DAC5B9D99045DD350BC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = F17F6C4FF2B113739CD23B46 /* CodeIslandWatchApp */;
+			target = F17F6C4FF2B113739CD23B46 /* CrewDeckWatchApp */;
 			targetProxy = 77D846086AB64AFE3A38762C /* PBXContainerItemProxy */;
 		};
 		A2BC3F7D6ACCF66CA492DBC4 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 98B3A00FDF4C8093790E92A5 /* CodeIslandCompanionWidget */;
+			target = 98B3A00FDF4C8093790E92A5 /* CrewDeckCompanionWidget */;
 			targetProxy = 1E6092132DEF91DC316807BF /* PBXContainerItemProxy */;
 		};
 		C5148171F25E135F3AB966AA /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 4BABFBE7E8161A80EA5F2EF8 /* CodeIslandWatchWidget */;
+			target = 4BABFBE7E8161A80EA5F2EF8 /* CrewDeckWatchWidget */;
 			targetProxy = CC09B6A7376464EE68BAEABC /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -844,9 +844,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
-				CODE_SIGN_ENTITLEMENTS = CodeIslandWatchApp/CodeIslandWatchApp.entitlements;
-				INFOPLIST_FILE = CodeIslandWatchApp/Info.plist;
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion.watchkitapp;
+				CODE_SIGN_ENTITLEMENTS = CrewDeckWatchApp/CrewDeckWatchApp.entitlements;
+				INFOPLIST_FILE = CrewDeckWatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion.watchkitapp;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;
@@ -925,14 +925,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
-				INFOPLIST_FILE = CodeIslandCompanionWidget/Info.plist;
+				INFOPLIST_FILE = CrewDeckCompanionWidget/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion.Widget;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion.Widget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -943,14 +943,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
-				CODE_SIGN_ENTITLEMENTS = CodeIslandWatchWidget/CodeIslandWatchWidget.entitlements;
-				INFOPLIST_FILE = CodeIslandWatchWidget/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = CrewDeckWatchWidget/CrewDeckWatchWidget.entitlements;
+				INFOPLIST_FILE = CrewDeckWatchWidget/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion.watchkitapp.Widget;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion.watchkitapp.Widget;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;
@@ -969,10 +969,10 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanionUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanionUITests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = CodeIslandCompanion;
+				TEST_TARGET_NAME = CrewDeckCompanion;
 			};
 			name = Release;
 		};
@@ -987,10 +987,10 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanionUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanionUITests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = CodeIslandCompanion;
+				TEST_TARGET_NAME = CrewDeckCompanion;
 			};
 			name = Debug;
 		};
@@ -1000,13 +1000,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				INFOPLIST_FILE = CodeIslandCompanion/Info.plist;
+				INFOPLIST_FILE = CrewDeckCompanion/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -1017,9 +1017,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
-				CODE_SIGN_ENTITLEMENTS = CodeIslandWatchApp/CodeIslandWatchApp.entitlements;
-				INFOPLIST_FILE = CodeIslandWatchApp/Info.plist;
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion.watchkitapp;
+				CODE_SIGN_ENTITLEMENTS = CrewDeckWatchApp/CrewDeckWatchApp.entitlements;
+				INFOPLIST_FILE = CrewDeckWatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion.watchkitapp;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;
@@ -1031,14 +1031,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
-				INFOPLIST_FILE = CodeIslandCompanionWidget/Info.plist;
+				INFOPLIST_FILE = CrewDeckCompanionWidget/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion.Widget;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion.Widget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1051,13 +1051,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				INFOPLIST_FILE = CodeIslandCompanion/Info.plist;
+				INFOPLIST_FILE = CrewDeckCompanion/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -1067,14 +1067,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
-				CODE_SIGN_ENTITLEMENTS = CodeIslandWatchWidget/CodeIslandWatchWidget.entitlements;
-				INFOPLIST_FILE = CodeIslandWatchWidget/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = CrewDeckWatchWidget/CrewDeckWatchWidget.entitlements;
+				INFOPLIST_FILE = CrewDeckWatchWidget/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CodeIslandCompanion.watchkitapp.Widget;
+				PRODUCT_BUNDLE_IDENTIFIER = top.fengye.CrewDeckCompanion.watchkitapp.Widget;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;
@@ -1085,7 +1085,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		09A0F4469E3BEFC56AEA65DC /* Build configuration list for PBXNativeTarget "CodeIslandWatchApp" */ = {
+		09A0F4469E3BEFC56AEA65DC /* Build configuration list for PBXNativeTarget "CrewDeckWatchApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				32F870500936896BCE33A6B3 /* Debug */,
@@ -1094,7 +1094,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		617E42F1DB082A010DA4EA86 /* Build configuration list for PBXProject "CodeIslandCompanion" */ = {
+		617E42F1DB082A010DA4EA86 /* Build configuration list for PBXProject "CrewDeckCompanion" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4C0F87C6E1B001694C287EB6 /* Debug */,
@@ -1103,7 +1103,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		6EC8AA2EC70B9F71655FCE14 /* Build configuration list for PBXNativeTarget "CodeIslandWatchWidget" */ = {
+		6EC8AA2EC70B9F71655FCE14 /* Build configuration list for PBXNativeTarget "CrewDeckWatchWidget" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				55EBFD3975F5103806518CCF /* Debug */,
@@ -1112,7 +1112,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		8B1AD1C2E22A23BD4CDC2ACF /* Build configuration list for PBXNativeTarget "CodeIslandCompanionWidget" */ = {
+		8B1AD1C2E22A23BD4CDC2ACF /* Build configuration list for PBXNativeTarget "CrewDeckCompanionWidget" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				50DD7B81379051DB778216CF /* Debug */,
@@ -1121,7 +1121,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		A4CCE8D20BB83E3C61AE9D46 /* Build configuration list for PBXNativeTarget "CodeIslandCompanionUITests" */ = {
+		A4CCE8D20BB83E3C61AE9D46 /* Build configuration list for PBXNativeTarget "CrewDeckCompanionUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				610D461328F4CA8DEE857634 /* Debug */,
@@ -1130,7 +1130,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		B1E48881EB1FEA099CD166C8 /* Build configuration list for PBXNativeTarget "CodeIslandCompanion" */ = {
+		B1E48881EB1FEA099CD166C8 /* Build configuration list for PBXNativeTarget "CrewDeckCompanion" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				DFE49D5E64392DB384649B7A /* Debug */,

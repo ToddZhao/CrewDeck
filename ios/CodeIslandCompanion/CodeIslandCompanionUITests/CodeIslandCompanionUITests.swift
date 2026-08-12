@@ -1,6 +1,6 @@
 import XCTest
 
-final class CodeIslandCompanionUITests: XCTestCase {
+final class CrewDeckCompanionUITests: XCTestCase {
     override func setUpWithError() throws {
         continueAfterFailure = false
     }
@@ -53,7 +53,7 @@ final class CodeIslandCompanionUITests: XCTestCase {
     @MainActor
     private func launchApp(mockState: String) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-CodeIslandCompanionMockState", mockState]
+        app.launchArguments = ["-CrewDeckCompanionMockState", mockState]
         app.launch()
         return app
     }

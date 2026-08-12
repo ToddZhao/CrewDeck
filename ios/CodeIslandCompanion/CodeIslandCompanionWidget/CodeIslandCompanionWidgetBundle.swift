@@ -2,8 +2,8 @@ import SwiftUI
 import WidgetKit
 
 @main
-struct CodeIslandCompanionWidgetBundle: WidgetBundle {
+struct CrewDeckCompanionWidgetBundle: WidgetBundle {
     var body: some Widget {
-        CodeIslandLiveActivityWidget()
+        CrewDeckLiveActivityWidget()
     }
 }

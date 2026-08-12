@@ -6,7 +6,7 @@ Current public submission target:
 
 - Version: `1.0.0`
 - Build: `4`
-- Primary working directory: `/Users/fengye/workspace/CodeIsland`
+- Primary working directory: `/Users/fengye/workspace/CrewDeck`
 - Xcode project: `ios/CodeIslandCompanion/CodeIslandCompanion.xcodeproj`
 
 ## Before Uploading a Build
@@ -14,8 +14,8 @@ Current public submission target:
 1. Confirm Apple Developer signing is selected for every target:
    - `CodeIslandCompanion`
    - `CodeIslandCompanionWidget`
-   - `CodeIslandWatchApp`
-   - `CodeIslandWatchWidget`
+   - `CrewDeckWatchApp`
+   - `CrewDeckWatchWidget`
 
 2. Confirm the app can be reviewed without a Mac:
    - Launch the iPhone app.

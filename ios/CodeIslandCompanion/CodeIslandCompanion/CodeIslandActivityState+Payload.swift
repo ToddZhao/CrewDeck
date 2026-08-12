@@ -1,6 +1,6 @@
 import Foundation
 
-extension CodeIslandActivityAttributes.ContentState {
+extension CrewDeckActivityAttributes.ContentState {
     init(payload: CompanionStatePayload) {
         self.init(
             sequence: payload.sequence,
@@ -20,11 +20,11 @@ extension CodeIslandActivityAttributes.ContentState {
         )
     }
 
-    private static func sessionPreviews(from payload: CompanionStatePayload) -> [CodeIslandSessionActivityPreview] {
+    private static func sessionPreviews(from payload: CompanionStatePayload) -> [CrewDeckSessionActivityPreview] {
         let previews = payload.sessions
         if !previews.isEmpty {
             return previews.map {
-                CodeIslandSessionActivityPreview(
+                CrewDeckSessionActivityPreview(
                     sessionId: $0.sessionId,
                     source: $0.source,
                     status: $0.status.rawValue,
@@ -37,7 +37,7 @@ extension CodeIslandActivityAttributes.ContentState {
         }
 
         return [
-            CodeIslandSessionActivityPreview(
+            CrewDeckSessionActivityPreview(
                 sessionId: payload.sessionId,
                 source: payload.source,
                 status: payload.status.rawValue,

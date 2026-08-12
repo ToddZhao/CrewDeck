@@ -35,7 +35,7 @@ final class WatchConnection: NSObject, ObservableObject {
 #if DEBUG && targetEnvironment(simulator)
         // The smoke-test simulator does not need local notification permission.
 #elseif DEBUG
-        let isSmokeTest = ProcessInfo.processInfo.arguments.contains("-CodeIslandWatchSmokeState")
+        let isSmokeTest = ProcessInfo.processInfo.arguments.contains("-CrewDeckWatchSmokeState")
         if !isSmokeTest {
             requestNotificationAuthorization()
         }
@@ -144,7 +144,7 @@ final class WatchConnection: NSObject, ObservableObject {
         content.sound = .default
 
         let request = UNNotificationRequest(
-            identifier: "code-island-\(next.sequence)",
+            identifier: "crewdeck-\(next.sequence)",
             content: content,
             trigger: nil
         )
@@ -154,7 +154,7 @@ final class WatchConnection: NSObject, ObservableObject {
 #if DEBUG
     private static func mockStateFromLaunchArguments() -> CompanionStatePayload? {
         let arguments = ProcessInfo.processInfo.arguments
-        guard let flagIndex = arguments.firstIndex(of: "-CodeIslandWatchSmokeState"),
+        guard let flagIndex = arguments.firstIndex(of: "-CrewDeckWatchSmokeState"),
               arguments.indices.contains(flagIndex + 1)
         else {
             return nil

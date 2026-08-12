@@ -1,40 +1,40 @@
 import SwiftUI
 import WidgetKit
 
-struct CodeIslandWatchStatusWidget: Widget {
+struct CrewDeckWatchStatusWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "CodeIslandWatchStatusWidget", provider: CodeIslandWatchTimelineProvider()) { entry in
-            CodeIslandWatchWidgetView(entry: entry)
+        StaticConfiguration(kind: "CrewDeckWatchStatusWidget", provider: CrewDeckWatchTimelineProvider()) { entry in
+            CrewDeckWatchWidgetView(entry: entry)
         }
-        .configurationDisplayName("Code Island")
+        .configurationDisplayName("CrewDeck")
         .description(L10n.t(zh: "显示当前 Mac 会话状态。", en: "Shows the current Mac session status."))
         .supportedFamilies([.accessoryCircular, .accessoryRectangular, .accessoryInline])
     }
 }
 
-struct CodeIslandWatchTimelineEntry: TimelineEntry {
+struct CrewDeckWatchTimelineEntry: TimelineEntry {
     let date: Date
     let state: CompanionStatePayload?
 }
 
-struct CodeIslandWatchTimelineProvider: TimelineProvider {
-    func placeholder(in context: Context) -> CodeIslandWatchTimelineEntry {
-        CodeIslandWatchTimelineEntry(date: Date(), state: nil)
+struct CrewDeckWatchTimelineProvider: TimelineProvider {
+    func placeholder(in context: Context) -> CrewDeckWatchTimelineEntry {
+        CrewDeckWatchTimelineEntry(date: Date(), state: nil)
     }
 
-    func getSnapshot(in context: Context, completion: @escaping (CodeIslandWatchTimelineEntry) -> Void) {
-        completion(CodeIslandWatchTimelineEntry(date: Date(), state: WatchStateStore.load()))
+    func getSnapshot(in context: Context, completion: @escaping (CrewDeckWatchTimelineEntry) -> Void) {
+        completion(CrewDeckWatchTimelineEntry(date: Date(), state: WatchStateStore.load()))
     }
 
-    func getTimeline(in context: Context, completion: @escaping (Timeline<CodeIslandWatchTimelineEntry>) -> Void) {
-        let entry = CodeIslandWatchTimelineEntry(date: Date(), state: WatchStateStore.load())
+    func getTimeline(in context: Context, completion: @escaping (Timeline<CrewDeckWatchTimelineEntry>) -> Void) {
+        let entry = CrewDeckWatchTimelineEntry(date: Date(), state: WatchStateStore.load())
         completion(Timeline(entries: [entry], policy: .after(Date().addingTimeInterval(5 * 60))))
     }
 }
 
-private struct CodeIslandWatchWidgetView: View {
+private struct CrewDeckWatchWidgetView: View {
     @Environment(\.widgetFamily) private var family
-    let entry: CodeIslandWatchTimelineEntry
+    let entry: CrewDeckWatchTimelineEntry
 
     var body: some View {
         switch family {

@@ -1,6 +1,6 @@
-# Code Island Buddy
+# CrewDeck Buddy
 
-This is the Xcode project for the Code Island iPhone, Live Activity, and Apple Watch Buddy.
+This is the Xcode project for the CrewDeck iPhone, Live Activity, and Apple Watch Buddy.
 
 For the product overview, setup guide, protocol notes, and screenshots, see:
 
@@ -8,17 +8,17 @@ For the product overview, setup guide, protocol notes, and screenshots, see:
 
 ## Project Contents
 
-- `CodeIslandCompanion/` - iPhone app
-- `CodeIslandCompanionWidget/` - iPhone Live Activity, Dynamic Island, and StandBy UI
-- `CodeIslandWatchApp/` - Apple Watch app
-- `CodeIslandWatchWidget/` - watchOS widget
+- `CrewDeckCompanion/` - iPhone app
+- `CrewDeckCompanionWidget/` - iPhone Live Activity, Dynamic Island, and StandBy UI
+- `CrewDeckWatchApp/` - Apple Watch app
+- `CrewDeckWatchWidget/` - watchOS widget
 - `Shared/` - shared models, display helpers, and mascot views
 - `project.yml` - XcodeGen project definition
 
 ## Open in Xcode
 
 ```bash
-cd ios/CodeIslandCompanion
+cd ios/CrewDeckCompanion
 xcodegen generate
-open CodeIslandCompanion.xcodeproj
+open CrewDeckCompanion.xcodeproj
 ```

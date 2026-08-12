@@ -1,6 +1,6 @@
 # Cline (VSCode extension) 支持
 
-本 branch 为 CodeIsland 添加了对 [Cline](https://github.com/clinebot/cline)（VSCode 扩展 `saoudrizwan.claude-dev`）的完整支持。
+本 branch 为 CrewDeck 添加了对 [Cline](https://github.com/clinebot/cline)（VSCode 扩展 `saoudrizwan.claude-dev`）的完整支持。
 
 ## 架构说明
 
@@ -16,12 +16,12 @@ Cline 是 VSCode 扩展，没有独立的 CLI 进程。与其他 CLI 工具（Cl
 
 | 文件 | 说明 |
 |------|------|
-| `Sources/CodeIsland/ClineView.swift` | Cline 吉祥物（绿色机器人 + 扳手），含 idle/working/alert 三态动画 |
-| `Sources/CodeIsland/Resources/cli-icons/cline.png` | Cline 图标（notch panel 用） |
+| `Sources/CrewDeck/ClineView.swift` | Cline 吉祥物（绿色机器人 + 扳手），含 idle/working/alert 三态动画 |
+| `Sources/CrewDeck/Resources/cli-icons/cline.png` | Cline 图标（notch panel 用） |
 
 ### 修改文件
 
-#### `Sources/CodeIslandBridge/main.swift`
+#### `Sources/CrewDeckBridge/main.swift`
 
 Cline 发送的 JSON 字段与标准格式不同，bridge 层做了以下适配：
 
@@ -31,7 +31,7 @@ Cline 发送的 JSON 字段与标准格式不同，bridge 层做了以下适配�
 - `preToolUse.parameters` → `tool_input`
 - 清除 `_ppid`（Cline hook 是 VSCode 派生的临时 shell，不应被当作持久进程追踪）
 
-#### `Sources/CodeIslandCore/EventNormalizer.swift`
+#### `Sources/CrewDeckCore/EventNormalizer.swift`
 
 新增 Cline 事件名到内部标准名的映射：
 
@@ -44,13 +44,13 @@ Cline 发送的 JSON 字段与标准格式不同，bridge 层做了以下适配�
 
 > `TaskComplete`/`TaskCancel` 映射到 `TaskRoundComplete` 而非 `Stop`。Cline 任务是单轮生命周期，收到完成/取消后会立即将会话置为 `.idle`，并丢弃随后乱序到达的旧工具事件，避免会话被重新点亮。
 
-#### `Sources/CodeIslandCore/SessionSnapshot.swift`
+#### `Sources/CrewDeckCore/SessionSnapshot.swift`
 
 - 将 `"cline"` 添加到 `supportedSources`
 - 新增 `"TaskRoundComplete"` 事件处理：清除 currentTool、提取 last_assistant_message、推入补全效果；对 Cline 会话立即置为 `.idle`
 - 添加 `"Cline"` 的 displayName
 
-#### `Sources/CodeIslandCore/Models.swift`
+#### `Sources/CrewDeckCore/Models.swift`
 
 为 Cline 的工具名添加别名，使 `toolDescription` 能正确提取描述：
 
@@ -62,7 +62,7 @@ Cline 发送的 JSON 字段与标准格式不同，bridge 层做了以下适配�
 | `write_to_file` | `Write` |
 | `search_files` | `Grep` |
 
-#### `Sources/CodeIsland/AppState.swift`
+#### `Sources/CrewDeck/AppState.swift`
 
 - `findPids` switch 新增 `"cline"` case（返回空数组）
 - `discoverActiveSessions` 调用 `findActiveClineSessions`
@@ -70,28 +70,28 @@ Cline 发送的 JSON 字段与标准格式不同，bridge 层做了以下适配�
 - `readRecentFromClineHistory`：解析 `api_conversation_history.json`，提取最近 3 条消息
 - `clineStorageRoot`：返回 Cline globalStorage 路径
 
-#### `Sources/CodeIsland/ConfigInstaller.swift`
+#### `Sources/CrewDeck/ConfigInstaller.swift`
 
 - 新增 `HookFormat.cline` 和 `HookFormat.none`
 - 注册 Cline 的 `CLIConfig`（8 个 hook 事件：UserPromptSubmit、PreToolUse、PostToolUse、TaskStart、TaskResume、TaskCancel、TaskComplete、PreCompact）
 - `installClineHooks`：在 `~/Documents/Cline/Hooks/` 下创建各事件的可执行 bash 脚本
 - `isClineHooksInstalled`：检查脚本是否包含 `codeisland-bridge --source cline` 标记
-- `uninstallClineHooks`：移除由 CodeIsland 安装的脚本
+- `uninstallClineHooks`：移除由 CrewDeck 安装的脚本
 - `cliExists`：检测 Cline globalStorage 目录或 `~/Documents/Cline` 是否存在
 
-#### `Sources/CodeIsland/MascotView.swift`
+#### `Sources/CrewDeck/MascotView.swift`
 
 添加 `"cline"` → `ClineView` 的分支。
 
-#### `Sources/CodeIsland/NotchPanelView.swift`
+#### `Sources/CrewDeck/NotchPanelView.swift`
 
 在 `cliIconFiles` 映射中添加 `"cline": "cline"`。
 
-#### `Sources/CodeIsland/SettingsView.swift`
+#### `Sources/CrewDeck/SettingsView.swift`
 
 在 Mascots 设置页添加 `ClineBot` 条目（绿色 `#00B37D`）。
 
-#### `Sources/CodeIsland/SoundManager.swift`
+#### `Sources/CrewDeck/SoundManager.swift`
 
 添加 `TaskRoundComplete` 事件到声音映射（使用 `8bit_complete` 音效）。
 
@@ -101,11 +101,11 @@ Cline 发送的 JSON 字段与标准格式不同，bridge 层做了以下适配�
 
 ### 测试
 
-#### `Tests/CodeIslandCoreTests/DerivedSessionStateTests.swift`
+#### `Tests/CrewDeckCoreTests/DerivedSessionStateTests.swift`
 
 `testNormalizesClineTaskTerminalEvents`：验证 `TaskComplete`/`TaskCancel` 均规范化为 `TaskRoundComplete`。
 
-#### `Tests/CodeIslandTests/AppStateToolUseCacheTests.swift`
+#### `Tests/CrewDeckTests/AppStateToolUseCacheTests.swift`
 
 `testClineTaskCompleteEndsSessionImmediately`：验证 Cline `TaskResume` 后 session 变为 `.processing`，收到 `TaskComplete` 后立即回到 `.idle`。
 

@@ -74,3 +74,15 @@ build-dir/
 # Python bytecode from local syntax checks
 __pycache__/
 *.pyc
+
+# Local server data store (contains activation records, tokens, device fingerprints)
+server/store.db
+*.db
+
+# Local research / non-source reports (not for remote)
+research_report_*.md
+
+# Sparkle signing artifacts / local keys (private key must never be committed)
+sparkle_privkey*
+*.sparkle.key
+sign_update*

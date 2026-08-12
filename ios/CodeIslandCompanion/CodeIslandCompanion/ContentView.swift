@@ -2,7 +2,7 @@ import MultipeerConnectivity
 import SwiftUI
 import UIKit
 
-private enum CodeIslandMotion {
+private enum CrewDeckMotion {
     static let open = Animation.spring(response: 0.42, dampingFraction: 0.82)
     static let close = Animation.spring(response: 0.38, dampingFraction: 1.0)
     static let pop = Animation.spring(response: 0.3, dampingFraction: 0.65)
@@ -41,9 +41,9 @@ struct ContentView: View {
                 guard liveActivity.isRunning, let state = connection.latestState else { return }
                 liveActivity.startOrUpdate(with: state)
             }
-            .animation(CodeIslandMotion.open, value: connection.connectedPeer)
-            .animation(CodeIslandMotion.pop, value: connection.latestState?.status)
-            .animation(CodeIslandMotion.micro, value: connection.browsing)
+            .animation(CrewDeckMotion.open, value: connection.connectedPeer)
+            .animation(CrewDeckMotion.pop, value: connection.latestState?.status)
+            .animation(CrewDeckMotion.micro, value: connection.browsing)
         }
         .background(Color.ciBackground.ignoresSafeArea())
         .preferredColorScheme(appearance.colorScheme)
@@ -335,8 +335,8 @@ private struct DiscoveryFill: View {
                 .padding(.top, 2)
 
             Text(L10n.t(
-                zh: "保持 iPhone 与 Mac 在同一网络，CodeIsland 会持续同步当前状态。",
-                en: "Keep your iPhone and Mac on the same network — CodeIsland will keep syncing the current status."
+                zh: "保持 iPhone 与 Mac 在同一网络，CrewDeck 会持续同步当前状态。",
+                en: "Keep your iPhone and Mac on the same network — CrewDeck will keep syncing the current status."
             ))
                 .font(.system(size: 13, weight: .medium))
                 .foregroundStyle(.ciForeground.opacity(0.42))
@@ -367,7 +367,7 @@ private struct CompactIslandBar: View {
 
             VStack(alignment: .leading, spacing: 1) {
                 MorphText(
-                    text: connection.latestState?.source.uppercased() ?? "CODEISLAND",
+                    text: connection.latestState?.source.uppercased() ?? "CREWDECK",
                     font: .system(size: 12, weight: .black, design: .rounded),
                     color: .ciForeground
                 )
@@ -437,7 +437,7 @@ private struct LiveIslandCard: View {
             HStack(spacing: 10) {
                 VStack(alignment: .leading, spacing: 3) {
                     MorphText(
-                        text: state.source.isEmpty ? "CodeIsland" : state.source.uppercased(),
+                        text: state.source.isEmpty ? "CrewDeck" : state.source.uppercased(),
                         font: .system(size: 15, weight: .bold, design: .rounded),
                         color: .ciForeground
                     )
@@ -489,7 +489,7 @@ private struct LiveIslandCard: View {
         .background(IslandShellShape().fill(Color.ciSurface))
         .overlay(IslandShellShape().stroke(pendingTint ?? Color.ciForeground.opacity(0.08), lineWidth: pendingTint == nil ? 1 : 1.5))
         .accessibilityElement(children: .contain)
-        .accessibilityLabel(L10n.t(zh: "CodeIsland 状态", en: "CodeIsland Status"))
+        .accessibilityLabel(L10n.t(zh: "CrewDeck 状态", en: "CrewDeck Status"))
         .accessibilityIdentifier("companion.statusCard")
     }
 
@@ -584,7 +584,7 @@ private struct DiscoveryIsland: View {
                     HStack(spacing: 10) {
                         ProgressView()
                             .tint(.green)
-                        Text(connection.browsing ? L10n.t(zh: "正在搜索附近的 CodeIsland", en: "Searching for nearby CodeIsland") : L10n.t(zh: "搜索已停止", en: "Search stopped"))
+                        Text(connection.browsing ? L10n.t(zh: "正在搜索附近的 CrewDeck", en: "Searching for nearby CrewDeck") : L10n.t(zh: "搜索已停止", en: "Search stopped"))
                             .font(.system(size: 14, weight: .medium))
                             .foregroundStyle(.ciForeground.opacity(0.72))
                         Spacer()
@@ -861,7 +861,7 @@ private struct StandByIsland: View {
 
                     VStack(alignment: .leading, spacing: 5) {
                         MorphText(
-                            text: sessions.count > 1 ? "CODE ISLAND" : (state.source.isEmpty ? "CODEISLAND" : state.source.uppercased()),
+                            text: sessions.count > 1 ? "CREWDECK" : (state.source.isEmpty ? "CREWDECK" : state.source.uppercased()),
                             font: .system(size: 32, weight: .black, design: .rounded),
                             color: .ciForeground
                         )
@@ -882,7 +882,7 @@ private struct StandByIsland: View {
                     HeroTranscript(messages: state.messages)
                 } else {
                     MorphText(
-                        text: CompanionDisplayText.workspace(state.workspaceName) ?? L10n.t(zh: "CodeIsland 已连接", en: "CodeIsland Connected"),
+                        text: CompanionDisplayText.workspace(state.workspaceName) ?? L10n.t(zh: "CrewDeck 已连接", en: "CrewDeck Connected"),
                         font: .system(size: 24, weight: .medium, design: .rounded),
                         color: .ciForeground.opacity(0.82),
                         lineLimit: 4
@@ -1027,7 +1027,7 @@ private struct StandBySessionBoard: View {
                 return items.isEmpty ? nil : StandByGroup(id: status.label, items: items)
             }
         case .cli:
-            let grouped = Dictionary(grouping: sessions) { $0.source.isEmpty ? "CODEISLAND" : $0.source.uppercased() }
+            let grouped = Dictionary(grouping: sessions) { $0.source.isEmpty ? "CREWDECK" : $0.source.uppercased() }
             return grouped.keys.sorted().map { StandByGroup(id: $0, items: grouped[$0] ?? []) }
         }
     }
@@ -1158,7 +1158,7 @@ private struct StandBySessionRow: View {
     // 会话名称：项目/工作区名优先，缺省回退来源（对齐 notch 以项目名为标题）。
     private var sessionName: String {
         CompanionDisplayText.workspace(session.workspaceName)
-            ?? (session.source.isEmpty ? "CODEISLAND" : session.source.uppercased())
+            ?? (session.source.isEmpty ? "CREWDECK" : session.source.uppercased())
     }
 
     // 待处理状态高亮：审批=橙、提问=蓝；其余不高亮。
@@ -1325,7 +1325,7 @@ private struct MorphText: View {
             .lineLimit(lineLimit)
             .blur(radius: blur * 4)
             .opacity(1 - blur * 0.15)
-            .animation(CodeIslandMotion.micro, value: blur)
+            .animation(CrewDeckMotion.micro, value: blur)
             .onChange(of: text) { _, newText in
                 guard newText != displayed else { return }
                 // 流式增量（前缀增长/回退）直接更新，不做模糊变形，

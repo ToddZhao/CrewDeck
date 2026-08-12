@@ -1,0 +1,14 @@
+{
+  "id": "crewdeck",
+  "name": "CrewDeck",
+  "description": "Bridges OpenClaw agent activity into the CrewDeck macOS notch panel.",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "activation": {
+    "onStartup": true
+  }
+}

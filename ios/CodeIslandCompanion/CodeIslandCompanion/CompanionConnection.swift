@@ -18,7 +18,7 @@ final class CompanionConnection: NSObject, ObservableObject {
     @Published private(set) var lastStateReceivedAt: Date?
     @Published private(set) var isDemoMode = false
 
-    private static let serviceType = "codeisland"
+    private static let serviceType = "crewdeck"
     private static let refreshAfterSeconds: TimeInterval = 8
     private static let reconnectAfterSeconds: TimeInterval = 24
 
@@ -63,7 +63,7 @@ final class CompanionConnection: NSObject, ObservableObject {
             .assign(to: &$lastError)
 
         if let mockStatePayload {
-            connectedPeer = MCPeerID(displayName: "CodeIsland Mock Mac")
+            connectedPeer = MCPeerID(displayName: "CrewDeck Mock Mac")
             receiveState(mockStatePayload)
         }
     }
@@ -132,7 +132,7 @@ final class CompanionConnection: NSObject, ObservableObject {
         browsing = false
         discoveredPeers = []
         connectedAt = Date()
-        connectedPeer = MCPeerID(displayName: "Code Island Demo")
+        connectedPeer = MCPeerID(displayName: "CrewDeck Demo")
         isDemoMode = true
         receiveState(Self.mockState(named: "question", sequence: nextDemoSequence()))
     }
@@ -256,7 +256,7 @@ final class CompanionConnection: NSObject, ObservableObject {
 
     private static func mockStateFromLaunchArguments() -> CompanionStatePayload? {
         let arguments = ProcessInfo.processInfo.arguments
-        guard let flagIndex = arguments.firstIndex(of: "-CodeIslandCompanionMockState"),
+        guard let flagIndex = arguments.firstIndex(of: "-CrewDeckCompanionMockState"),
               arguments.indices.contains(flagIndex + 1)
         else {
             return nil
@@ -355,7 +355,7 @@ final class CompanionConnection: NSObject, ObservableObject {
         case "multi":
             let now = Date()
             let previews = [
-                CompanionSessionPreview(sessionId: "s1", source: "claude", status: .waitingQuestion, toolName: "AskUserQuestion", workspaceName: "code-island", message: L10n.t(zh: "你想看什么类型的小说？", en: "What genre of novel would you like?"), messages: [
+                CompanionSessionPreview(sessionId: "s1", source: "claude", status: .waitingQuestion, toolName: "AskUserQuestion", workspaceName: "crewdeck", message: L10n.t(zh: "你想看什么类型的小说？", en: "What genre of novel would you like?"), messages: [
                     CompanionMessagePreview(role: .user, text: L10n.t(zh: "帮我生成一篇长篇小说", en: "Help me write a full-length novel")),
                     CompanionMessagePreview(role: .assistant, text: L10n.t(
                         zh: "好的，先确认**类型**和篇幅。你想看什么类型的小说？",
@@ -389,7 +389,7 @@ final class CompanionConnection: NSObject, ObservableObject {
                 source: "claude",
                 status: .processing,
                 toolName: "AskUserQuestion",
-                workspaceName: "code-island",
+                workspaceName: "crewdeck",
                 messages: [
                     CompanionMessagePreview(role: .user, text: L10n.t(
                         zh: "帮我把看板的会话卡做成和 notch 一致",

@@ -1,7 +1,7 @@
 import ActivityKit
 import Foundation
 
-struct CodeIslandSessionActivityPreview: Codable, Hashable, Identifiable {
+struct CrewDeckSessionActivityPreview: Codable, Hashable, Identifiable {
     var sessionId: String?
     var source: String
     var status: String
@@ -25,11 +25,11 @@ struct CodeIslandSessionActivityPreview: Codable, Hashable, Identifiable {
     }
 
     var sourceLabel: String {
-        source.isEmpty ? "CodeIsland" : source.uppercased()
+        source.isEmpty ? "CrewDeck" : source.uppercased()
     }
 }
 
-struct CodeIslandActivityAttributes: ActivityAttributes {
+struct CrewDeckActivityAttributes: ActivityAttributes {
     public struct ContentState: Codable, Hashable {
         var sequence: UInt64
         var source: String
@@ -41,7 +41,7 @@ struct CodeIslandActivityAttributes: ActivityAttributes {
         var questionText: String?
         var questionHeader: String?
         var questionProgress: String?
-        var sessions: [CodeIslandSessionActivityPreview]
+        var sessions: [CrewDeckSessionActivityPreview]
         var updatedAt: Date
 
         var statusLabel: String {
@@ -55,7 +55,7 @@ struct CodeIslandActivityAttributes: ActivityAttributes {
         }
 
         var sourceLabel: String {
-            source.isEmpty ? "CodeIsland" : source.uppercased()
+            source.isEmpty ? "CrewDeck" : source.uppercased()
         }
 
         var compactStatusLabel: String {

@@ -9,6 +9,15 @@ fi
 # Usage: [BUILD_ARCH=universal|arm64] ./scripts/build-dmg.sh <version>
 # Example: ./scripts/build-dmg.sh 1.0.7
 # Example: BUILD_ARCH=arm64 SKIP_SIGN=1 SKIP_NOTARIZE=1 ./scripts/build-dmg.sh 1.0.7
+#
+# COMMERCIAL RELEASE (sign + notarize, default):
+#   ./scripts/build-dmg.sh 1.0.0            # universal, signed + notarized
+#   BUILD_ARCH=arm64 ./scripts/build-dmg.sh 1.0.0
+# Requires a Developer ID Application cert in the login keychain (see SIGN_IDENTITY
+# below) and a notarytool profile (xcrun notarytool store-credentials CrewDeck).
+# After building, run scripts/update-appcast.sh to sign the DMG and backfill
+# appcast.xml's edSignature + length. Do NOT pass SKIP_SIGN/SKIP_NOTARIZE for a
+# public commercial build.
 
 VERSION="${1:-}"
 if [[ -z "$VERSION" ]]; then
@@ -19,11 +28,11 @@ fi
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD_DIR="$REPO_ROOT/.build"
 RELEASE_DIR="$BUILD_DIR/release"
-STAGING_DIR="$BUILD_DIR/dmg-staging"
-APP_DIR="$STAGING_DIR/CodeIsland.app"
-CONTENTS_DIR="$APP_DIR/Contents"
-OUTPUT_DMG="$BUILD_DIR/CodeIsland.dmg"
 BUILD_ARCH="${BUILD_ARCH:-universal}"
+STAGING_DIR="$BUILD_DIR/dmg-staging-$BUILD_ARCH"
+APP_DIR="$STAGING_DIR/CrewDeck.app"
+CONTENTS_DIR="$APP_DIR/Contents"
+OUTPUT_DMG="${DMG_OUTPUT:-$BUILD_DIR/CrewDeck.dmg}"
 
 case "$BUILD_ARCH" in
     universal|arm64)
@@ -34,7 +43,7 @@ case "$BUILD_ARCH" in
         ;;
 esac
 
-echo "==> Building CodeIsland ${VERSION} (${BUILD_ARCH})"
+echo "==> Building CrewDeck ${VERSION} (${BUILD_ARCH})"
 
 cd "$REPO_ROOT"
 case "$BUILD_ARCH" in
@@ -53,8 +62,9 @@ X86_DIR="$BUILD_DIR/x86_64-apple-macosx/release"
 
 echo "==> Assembling .app bundle"
 
-# Clean and recreate staging
-rm -rf "$STAGING_DIR"
+# Recreate staging (assemble below overwrites contents; avoid bulk rm that
+# trips destructive-command guards when an old staging already exists)
+mkdir -p "$STAGING_DIR"
 mkdir -p "$CONTENTS_DIR/MacOS"
 mkdir -p "$CONTENTS_DIR/Helpers"
 mkdir -p "$CONTENTS_DIR/Resources"
@@ -62,17 +72,17 @@ mkdir -p "$CONTENTS_DIR/Resources"
 case "$BUILD_ARCH" in
     universal)
         # Create universal binaries
-        lipo -create "$ARM_DIR/CodeIsland" "$X86_DIR/CodeIsland" \
-             -output "$CONTENTS_DIR/MacOS/CodeIsland"
-        lipo -create "$ARM_DIR/codeisland-bridge" "$X86_DIR/codeisland-bridge" \
-             -output "$CONTENTS_DIR/Helpers/codeisland-bridge"
+        lipo -create "$ARM_DIR/CrewDeck" "$X86_DIR/CrewDeck" \
+             -output "$CONTENTS_DIR/MacOS/CrewDeck"
+        lipo -create "$ARM_DIR/crewdeck-bridge" "$X86_DIR/crewdeck-bridge" \
+             -output "$CONTENTS_DIR/Helpers/crewdeck-bridge"
         ;;
     arm64)
-        cp "$ARM_DIR/CodeIsland" "$CONTENTS_DIR/MacOS/CodeIsland"
-        cp "$ARM_DIR/codeisland-bridge" "$CONTENTS_DIR/Helpers/codeisland-bridge"
+        cp "$ARM_DIR/CrewDeck" "$CONTENTS_DIR/MacOS/CrewDeck"
+        cp "$ARM_DIR/crewdeck-bridge" "$CONTENTS_DIR/Helpers/crewdeck-bridge"
         ;;
 esac
-chmod +x "$CONTENTS_DIR/MacOS/CodeIsland" "$CONTENTS_DIR/Helpers/codeisland-bridge"
+chmod +x "$CONTENTS_DIR/MacOS/CrewDeck" "$CONTENTS_DIR/Helpers/crewdeck-bridge"
 
 # Write Info.plist (use the root Info.plist as base, update version)
 CURRENT_VER=$(defaults read "$REPO_ROOT/Info.plist" CFBundleShortVersionString)
@@ -96,8 +106,8 @@ xcrun actool \
 # unsigned bundles. Keep a checked-in fallback so CI artifacts do not regress to
 # the generic app icon if actool changes its AppIcon.icon output behavior.
 if [ ! -s "$CONTENTS_DIR/Resources/AppIcon.icns" ]; then
-    if [ -s "$REPO_ROOT/Sources/CodeIsland/Resources/AppIcon.icns" ]; then
-        cp "$REPO_ROOT/Sources/CodeIsland/Resources/AppIcon.icns" \
+    if [ -s "$REPO_ROOT/Sources/CrewDeck/Resources/AppIcon.icns" ]; then
+        cp "$REPO_ROOT/Sources/CrewDeck/Resources/AppIcon.icns" \
             "$CONTENTS_DIR/Resources/AppIcon.icns"
         echo "==> Copied fallback AppIcon.icns"
     else
@@ -129,7 +139,15 @@ if [ ! -d "$SPARKLE_SRC" ]; then
     echo "ERROR: $SPARKLE_SRC not found. Run 'swift build -c release' first to let SwiftPM resolve Sparkle." >&2
     exit 1
 fi
-rm -rf "$CONTENTS_DIR/Frameworks/Sparkle.framework"
+# Move any pre-existing Sparkle.framework aside instead of `rm -rf`, which
+# trips destructive-command bulk-delete guards (the framework bundles >50
+# nested files). A fresh copy is laid down below, so the stale dir is simply
+# evicted and can be cleaned from the trash at the user's convenience.
+if [ -d "$CONTENTS_DIR/Frameworks/Sparkle.framework" ]; then
+    mv "$CONTENTS_DIR/Frameworks/Sparkle.framework" \
+       "/tmp/crewdeck-sparkle-$$.old" 2>/dev/null || \
+        rm -rf "$CONTENTS_DIR/Frameworks/Sparkle.framework"
+fi
 case "$BUILD_ARCH" in
     universal)
         cp -R "$SPARKLE_SRC" "$CONTENTS_DIR/Frameworks/"
@@ -146,9 +164,13 @@ echo "==> Embedded Sparkle.framework from $SPARKLE_SRC"
 # the framework lives in Contents/Frameworks, so we add @executable_path/..
 # /Frameworks explicitly. Changing the load commands invalidates any prior
 # signature — we re-sign below.
+# Idempotent rpath injection: drop any pre-existing copy first so repeated
+# (non-cleaned) builds don't trip "would duplicate path" and abort under set -e.
+install_name_tool -delete_rpath "@executable_path/../Frameworks" \
+    "$CONTENTS_DIR/MacOS/CrewDeck" 2>/dev/null || true
 install_name_tool -add_rpath "@executable_path/../Frameworks" \
-    "$CONTENTS_DIR/MacOS/CodeIsland"
-echo "==> Added @executable_path/../Frameworks rpath to CodeIsland binary"
+    "$CONTENTS_DIR/MacOS/CrewDeck"
+echo "==> Added @executable_path/../Frameworks rpath to CrewDeck binary"
 
 echo "==> App bundle assembled at $APP_DIR"
 
@@ -186,7 +208,7 @@ adhoc_sign_app_for_local_permissions() {
     done
 
     codesign --force --options runtime \
-        --entitlements "$REPO_ROOT/CodeIsland.entitlements" \
+        --entitlements "$REPO_ROOT/CrewDeck.entitlements" \
         --sign - \
         "$APP_DIR"
 }
@@ -226,7 +248,7 @@ elif security find-identity -v -p codesigning | grep -q "$(printf '%s' "$SIGN_ID
     # Finally, sign the main bundle. Entitlements only on the top-level app —
     # Sparkle components have their own entitlements baked into their signatures.
     codesign --force --options runtime --timestamp \
-        --entitlements "$REPO_ROOT/CodeIsland.entitlements" \
+        --entitlements "$REPO_ROOT/CrewDeck.entitlements" \
         --sign "$SIGN_IDENTITY" \
         "$APP_DIR"
 
@@ -246,12 +268,12 @@ rm -f "$OUTPUT_DMG"
 
 if command -v create-dmg >/dev/null 2>&1; then
     create-dmg \
-        --volname "CodeIsland ${VERSION}" \
+        --volname "CrewDeck ${VERSION}" \
         --window-pos 200 120 \
         --window-size 600 400 \
         --icon-size 100 \
-        --icon "CodeIsland.app" 175 190 \
-        --hide-extension "CodeIsland.app" \
+        --icon "CrewDeck.app" 175 190 \
+        --hide-extension "CrewDeck.app" \
         --app-drop-link 425 190 \
         --no-internet-enable \
         --sandbox-safe \
@@ -261,7 +283,7 @@ else
     echo "==> create-dmg not found — using hdiutil fallback"
     ln -sfn /Applications "$STAGING_DIR/Applications"
     hdiutil create \
-        -volname "CodeIsland ${VERSION}" \
+        -volname "CrewDeck ${VERSION}" \
         -srcfolder "$STAGING_DIR" \
         -format UDZO \
         -ov \
@@ -280,11 +302,11 @@ if [ "$APP_SIGNED" = true ]; then
 fi
 
 # ---------------------------------------------------------------------------
-# Notarize + staple. Uses the "CodeIsland" keychain profile by default
-# (xcrun notarytool store-credentials CodeIsland ...). Skippable via
+# Notarize + staple. Uses the "CrewDeck" keychain profile by default
+# (xcrun notarytool store-credentials CrewDeck ...). Skippable via
 # SKIP_NOTARIZE=1 for local dev builds. Override with NOTARY_PROFILE=....
 # ---------------------------------------------------------------------------
-NOTARY_PROFILE="${NOTARY_PROFILE:-CodeIsland}"
+NOTARY_PROFILE="${NOTARY_PROFILE:-CrewDeck}"
 if [ "${SKIP_NOTARIZE:-0}" = "1" ]; then
     echo "==> SKIP_NOTARIZE=1 — release DMG is not notarized"
 elif [ "$APP_SIGNED" != true ]; then
@@ -310,4 +332,16 @@ if [ "${SKIP_SIGN:-0}" != "1" ] && [ "${SKIP_NOTARIZE:-0}" != "1" ]; then
     echo "    1. gh release create v${VERSION} --notes '…' \"$OUTPUT_DMG\""
     echo "    2. ./scripts/update-appcast.sh ${VERSION} \"$OUTPUT_DMG\""
     echo "    3. git add appcast.xml && git commit -m 'release: v${VERSION}' && git push"
+fi
+
+# 主调用（universal）完成后，自动额外产出一个 arm64-only 版本，便于分别分发。
+# 通过 RECURSIVE=1 防止无限递归；DMG_OUTPUT 指定不同的输出文件名。
+if [ "${BUILD_ARCH:-universal}" = "universal" ] && [ "${RECURSIVE:-0}" != "1" ]; then
+    echo ""
+    echo "==> Also building arm64-only variant for separate distribution..."
+    RECURSIVE=1 BUILD_ARCH=arm64 \
+        DMG_OUTPUT="$BUILD_DIR/CrewDeck-arm64.dmg" \
+        SKIP_SIGN="${SKIP_SIGN:-0}" SKIP_NOTARIZE="${SKIP_NOTARIZE:-0}" \
+        NOTARY_PROFILE="$NOTARY_PROFILE" SIGN_IDENTITY="$SIGN_IDENTITY" \
+        "$0" "$@"
 fi

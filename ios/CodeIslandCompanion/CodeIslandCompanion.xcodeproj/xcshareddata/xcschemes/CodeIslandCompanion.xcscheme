@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "F3973306BF558558774D5BD7"
-               BuildableName = "CodeIslandCompanion.app"
-               BlueprintName = "CodeIslandCompanion"
-               ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+               BuildableName = "CrewDeckCompanion.app"
+               BlueprintName = "CrewDeckCompanion"
+               ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -30,9 +30,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "B4BEC668A900808C83219452"
-               BuildableName = "CodeIslandCompanionUITests.xctest"
-               BlueprintName = "CodeIslandCompanionUITests"
-               ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+               BuildableName = "CrewDeckCompanionUITests.xctest"
+               BlueprintName = "CrewDeckCompanionUITests"
+               ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -44,9 +44,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "98B3A00FDF4C8093790E92A5"
-               BuildableName = "CodeIslandCompanionWidget.appex"
-               BlueprintName = "CodeIslandCompanionWidget"
-               ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+               BuildableName = "CrewDeckCompanionWidget.appex"
+               BlueprintName = "CrewDeckCompanionWidget"
+               ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -58,9 +58,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "F17F6C4FF2B113739CD23B46"
-               BuildableName = "CodeIslandWatchApp.app"
-               BlueprintName = "CodeIslandWatchApp"
-               ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+               BuildableName = "CrewDeckWatchApp.app"
+               BlueprintName = "CrewDeckWatchApp"
+               ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -72,9 +72,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "4BABFBE7E8161A80EA5F2EF8"
-               BuildableName = "CodeIslandWatchWidget.appex"
-               BlueprintName = "CodeIslandWatchWidget"
-               ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+               BuildableName = "CrewDeckWatchWidget.appex"
+               BlueprintName = "CrewDeckWatchWidget"
+               ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -89,9 +89,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "F3973306BF558558774D5BD7"
-            BuildableName = "CodeIslandCompanion.app"
-            BlueprintName = "CodeIslandCompanion"
-            ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+            BuildableName = "CrewDeckCompanion.app"
+            BlueprintName = "CrewDeckCompanion"
+            ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -100,9 +100,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "B4BEC668A900808C83219452"
-               BuildableName = "CodeIslandCompanionUITests.xctest"
-               BlueprintName = "CodeIslandCompanionUITests"
-               ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+               BuildableName = "CrewDeckCompanionUITests.xctest"
+               BlueprintName = "CrewDeckCompanionUITests"
+               ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -124,9 +124,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "F3973306BF558558774D5BD7"
-            BuildableName = "CodeIslandCompanion.app"
-            BlueprintName = "CodeIslandCompanion"
-            ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+            BuildableName = "CrewDeckCompanion.app"
+            BlueprintName = "CrewDeckCompanion"
+            ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -143,9 +143,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "F3973306BF558558774D5BD7"
-            BuildableName = "CodeIslandCompanion.app"
-            BlueprintName = "CodeIslandCompanion"
-            ReferencedContainer = "container:CodeIslandCompanion.xcodeproj">
+            BuildableName = "CrewDeckCompanion.app"
+            BlueprintName = "CrewDeckCompanion"
+            ReferencedContainer = "container:CrewDeckCompanion.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
